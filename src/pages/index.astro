@@ -185,6 +185,51 @@ const orgStructuredData = {
     </div>
   </section>
 
+  <!-- Catálogo — invitación a explorar por vía -->
+  <section class="section-catalog" aria-labelledby="catalog-heading">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <h2 id="catalog-heading" class="section-title">Explorá el catálogo</h2>
+          <p class="section-lead">Encontrá la solución que necesitás según cómo querés buscar.</p>
+        </div>
+        <a href="/productos" class="see-all-link">Ver todo el catálogo →</a>
+      </div>
+      <ul class="catalog-cards" role="list">
+        <li>
+          <a href="/productos?via=analito" class="catalog-card">
+            <div class="catalog-card__icon" aria-hidden="true">
+              <Icon name="lucide:flask-conical" size={28} />
+            </div>
+            <h3 class="catalog-card__title">Analito</h3>
+            <p class="catalog-card__body">Encontrá reactivos, controles y calibradores para el analito que necesitás determinar.</p>
+            <span class="catalog-card__cta" aria-hidden="true">Explorar →</span>
+          </a>
+        </li>
+        <li>
+          <a href="/productos?via=instrumento" class="catalog-card">
+            <div class="catalog-card__icon" aria-hidden="true">
+              <Icon name="lucide:microscope" size={28} />
+            </div>
+            <h3 class="catalog-card__title">Instrumento</h3>
+            <p class="catalog-card__body">Encontrá reactivos y consumibles compatibles con el instrumento o analizador que tenés.</p>
+            <span class="catalog-card__cta" aria-hidden="true">Explorar →</span>
+          </a>
+        </li>
+        <li>
+          <a href="/productos?via=aplicacion" class="catalog-card">
+            <div class="catalog-card__icon" aria-hidden="true">
+              <Icon name="lucide:stethoscope" size={28} />
+            </div>
+            <h3 class="catalog-card__title">Aplicación clínica</h3>
+            <p class="catalog-card__body">Explorá las soluciones organizadas por área diagnóstica: hematología, coagulación, inmunología y más.</p>
+            <span class="catalog-card__cta" aria-hidden="true">Explorar →</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- Novedades y Conocimiento — últimas 3 publicaciones -->
   <section class="section-posts" aria-labelledby="posts-heading">
     <div class="container">
@@ -199,15 +244,22 @@ const orgStructuredData = {
         {latestPosts.map((post) => (
           <li>
             <a href={`/novedades/${post.data.slug}`} class="post-card">
-              <div class="post-card__meta">
-                <span class="post-card__cat">{post.data.category}</span>
-                <time class="post-card__date" datetime={post.data.date}>
-                  {new Date(post.data.date + 'T12:00:00').toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })}
-                </time>
+              {post.data.image && (
+                <div class="post-card__image">
+                  <img src={post.data.image} alt="" width="400" height="225" loading="lazy" decoding="async" />
+                </div>
+              )}
+              <div class="post-card__content">
+                <div class="post-card__meta">
+                  <span class="post-card__cat">{post.data.category}</span>
+                  <time class="post-card__date" datetime={post.data.date}>
+                    {new Date(post.data.date + 'T12:00:00').toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })}
+                  </time>
+                </div>
+                <h3 class="post-card__title">{post.data.title}</h3>
+                <p class="post-card__excerpt">{post.data.excerpt}</p>
+                <span class="post-card__cta" aria-hidden="true">Leer más →</span>
               </div>
-              <h3 class="post-card__title">{post.data.title}</h3>
-              <p class="post-card__excerpt">{post.data.excerpt}</p>
-              <span class="post-card__cta" aria-hidden="true">Leer más →</span>
             </a>
           </li>
         ))}
@@ -660,7 +712,82 @@ const orgStructuredData = {
     opacity: 1;
   }
 
-  /* ─── Novedades ─────────────────────────────────────────── */
+  /* ─── Catálogo ──────────────────────────────────────────── */
+  .section-catalog {
+    padding-block: 4rem;
+    background: var(--wm-bg);
+  }
+
+  .catalog-cards {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  @media (max-width: 900px) {
+    .catalog-cards { grid-template-columns: 1fr; }
+  }
+
+  .catalog-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 2rem 1.75rem;
+    border: 1px solid var(--wm-border);
+    border-radius: var(--radius);
+    background: var(--wm-bg);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    height: 100%;
+  }
+
+  .catalog-card:hover {
+    border-color: var(--wm-teal);
+    box-shadow: 0 4px 20px color-mix(in srgb, var(--wm-teal) 10%, transparent);
+    background: color-mix(in srgb, var(--wm-teal) 3%, var(--wm-bg));
+  }
+
+  .catalog-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--wm-teal) 10%, transparent);
+    color: var(--wm-teal);
+    flex-shrink: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  .catalog-card__title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--wm-blue);
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .catalog-card__body {
+    font-size: 0.9375rem;
+    color: var(--wm-text-muted);
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+  }
+
+  .catalog-card__cta {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--wm-teal);
+    margin-top: 0.5rem;
+  }
+
+  /* ─── Novedades ──────────────────────────────────────────── */
   .section-posts {
     padding-block: 4rem;
     background: var(--wm-bg-soft);
@@ -704,8 +831,6 @@ const orgStructuredData = {
   .post-card {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-    padding: 1.5rem;
     background: var(--wm-bg);
     border: 1px solid var(--wm-border);
     border-radius: var(--radius);
@@ -713,11 +838,39 @@ const orgStructuredData = {
     color: var(--wm-text);
     transition: border-color 0.15s, box-shadow 0.15s;
     height: 100%;
+    overflow: hidden;
   }
 
   .post-card:hover {
     border-color: var(--wm-blue);
     box-shadow: 0 4px 16px rgba(42, 79, 142, 0.1);
+  }
+
+  .post-card__image {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--wm-bg-soft);
+    flex-shrink: 0;
+  }
+
+  .post-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s;
+  }
+
+  .post-card:hover .post-card__image img {
+    transform: scale(1.03);
+  }
+
+  .post-card__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem 1.5rem 1.5rem;
+    flex: 1;
   }
 
   .post-card__meta {

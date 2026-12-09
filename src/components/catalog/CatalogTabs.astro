@@ -1,4 +1,6 @@
 ---
+import { Icon } from 'astro-icon/components';
+
 interface Props {
   activeVia: string | null;
 }
@@ -6,10 +8,10 @@ interface Props {
 const { activeVia } = Astro.props;
 
 const tabs = [
-  { via: 'analito',     icon: '🔬', label: 'Por analito' },
-  { via: 'instrumento', icon: '⚙️', label: 'Por instrumento' },
-  { via: 'aplicacion',  icon: '🏥', label: 'Por aplicación' },
-  { via: 'todo',        icon: '📋', label: 'Ver todo' },
+  { via: 'analito',     icon: 'lucide:flask-conical',  label: 'Por analito' },
+  { via: 'instrumento', icon: 'lucide:microscope',      label: 'Por instrumento' },
+  { via: 'aplicacion',  icon: 'lucide:stethoscope',     label: 'Por aplicación' },
+  { via: 'todo',        icon: 'lucide:layout-grid',     label: 'Ver todo' },
 ] as const;
 ---
 
@@ -21,7 +23,7 @@ const tabs = [
       type="button"
       aria-current={activeVia === via ? 'page' : undefined}
     >
-      <span aria-hidden="true">{icon}</span>
+      <Icon name={icon} size={15} aria-hidden="true" />
       <span>{label}</span>
     </button>
   ))}

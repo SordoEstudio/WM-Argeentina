@@ -128,7 +128,14 @@ const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.dat
   const KIND_LABELS: Record<string, string> = {
     instrument: 'Instrumento', reagent: 'Reactivo', control: 'Control',
     calibrator: 'Calibrador', consumable: 'Consumible', software: 'Software', accessory: 'Accesorio',
+    service: 'Servicio', line: 'Solución',
   };
+
+  function entryUrl(item: SearchEntry): string {
+    if (item.kind === 'service') return '/servicios';
+    if (item.kind === 'line') return `/soluciones/${item.slug}`;
+    return `/productos/${item.slug}`;
+  }
 
   async function loadSearchData(): Promise<SearchEntry[]> {
     if (searchData) return searchData;
@@ -164,7 +171,7 @@ const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.dat
     let html = `<ul class="gsp-list" role="list">`;
     for (const item of shown) {
       const kind = KIND_LABELS[item.kind] ?? item.kind;
-      html += `<li><a href="/productos/${item.slug}" class="gsp-item"><span class="gsp-kind">${kind}</span><span class="gsp-name">${item.name}</span></a></li>`;
+      html += `<li><a href="${entryUrl(item)}" class="gsp-item"><span class="gsp-kind">${kind}</span><span class="gsp-name">${item.name}</span></a></li>`;
     }
     html += '</ul>';
     if (hits.length > 8) {

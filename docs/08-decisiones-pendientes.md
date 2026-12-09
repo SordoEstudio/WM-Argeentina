@@ -37,7 +37,7 @@ Estado: 🔴 bloquea desarrollo · 🟡 bloquea una parte · 🟢 puede esperar.
 | D-14 | Convenciones: idioma de código/commits, ramas, Conventional Commits | 🟢 | Ver AGENTS.md §4 | AGENTS |
 | D-15 | Fuera de alcance: e-commerce/carrito/login | 🟢 | Fuera | 00 |
 | D-16 | Trabajá con Nosotros: campos del formulario, CV por mail o subida, base de talentos, retención | 🟡 | — | 03 |
-| D-17 | Contacto: opciones de "Tipo de consulta", obligatoriedad de campos | 🟡 | — | 03 |
+| D-17 ✅ | Contacto: opciones de "Tipo de consulta" implementadas (cliente puede modificar); campos opcionales salvo Nombre/Institución/Email | — | — | — |
 | D-18 | Mapeo de categorías del sitio actual → 10 líneas, y redirects 301 | 🟡 | Ver `04` §3 y `01` §5 | 01, 04 |
 | D-19 | Legales (privacidad, términos, cookies), analítica y consentimiento | 🟡 | — | 03, 09 |
 | D-20 | Dominio final, cuenta/equipo de Vercel, entornos (preview/staging/prod), rutas y slugs | 🟡 | `wmargentina.com.ar` | 01, 07 |

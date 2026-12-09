@@ -125,13 +125,14 @@ const manufacturers = (await getCollection('manufacturers')).sort((a, b) => a.da
 
           <div class="field field--wide">
             <label for="tipoConsulta">Tipo de consulta</label>
-            <!-- D-17: opciones pendientes de confirmar con el cliente -->
             <select id="tipoConsulta" name="tipoConsulta">
               <option value="">Seleccioná un tipo</option>
-              <option value="comercial">Consulta comercial</option>
-              <option value="soporte">Soporte técnico</option>
-              <option value="capacitacion">Capacitación</option>
-              <option value="otro">Otro</option>
+              <option value="informacion">Información sobre productos o equipos</option>
+              <option value="cotizacion">Solicitud de cotización</option>
+              <option value="soporte">Soporte técnico posventa</option>
+              <option value="capacitacion">Capacitación y formación</option>
+              <option value="comercial">Consulta comercial / distribución</option>
+              <option value="otro">Otra consulta</option>
             </select>
           </div>
 

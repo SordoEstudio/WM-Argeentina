@@ -104,30 +104,25 @@ const blocks = pageData?.data.blocks as {
   </section>
 
   <!-- Empresas representadas -->
-  <section class="section section--blue" aria-labelledby="manufacturers-heading">
-    <div class="container">
+  <section class="section--brands-blue" aria-labelledby="manufacturers-heading">
+    <div class="container brands-header">
       <h2 id="manufacturers-heading" class="section-title--white">
         Empresas que confían en WM Argentina
         <ContentTag status="validar" label="Validar lista" note="Las 7 empresas del sitio anterior son provisorias — confirmar y agregar las 5 restantes (P-07)" />
       </h2>
       <p class="section-lead--white">Logos y nombres definitivos pendientes de confirmación (P-07).</p>
-      <ul class="manufacturers-grid" role="list">
-        {manufacturers.map((m) => (
-          <li class:list={['manufacturer-card', m.data.provisional && 'manufacturer-card--provisional']}>
+    </div>
+    <div class="brands-track-wrapper" aria-hidden="true">
+      <div class="brands-track">
+        {[...manufacturers, ...manufacturers].map((m) => (
+          <div class="brand-item">
             {m.data.logo
-              ? <img src={m.data.logo} alt={m.data.name} width="120" height="48" loading="lazy" decoding="async" class="manufacturer-logo" />
-              : <span class="manufacturer-name">{m.data.name}</span>
+              ? <img src={m.data.logo} alt={m.data.name} height="36" loading="lazy" decoding="async" class="brand-logo" />
+              : <span class="brand-name">{m.data.name}</span>
             }
-            {m.data.provisional && (
-              <ContentTag
-                status={m.data.name.startsWith('Empresa Representada') ? 'falta' : 'validar'}
-                label={m.data.name.startsWith('Empresa Representada') ? 'Falta' : 'Validar'}
-                note={m.data.note}
-              />
-            )}
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
     </div>
   </section>
 
@@ -368,11 +363,21 @@ const blocks = pageData?.data.blocks as {
     flex-shrink: 0;
   }
 
-  .manufacturers-grid { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; }
-  .manufacturer-card { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius); padding: 1.25rem 1rem; text-align: center; font-weight: 500; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; min-height: 80px; }
-  .manufacturer-card--provisional { opacity: 0.85; }
-  .manufacturer-logo { max-width: 120px; max-height: 48px; width: auto; height: auto; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.9; }
-  .manufacturer-name { color: rgba(255,255,255,0.85); font-size: 0.9375rem; }
+  .section--brands-blue { background: var(--wm-blue); padding-block: 2.5rem 2rem; overflow: hidden; }
+  .brands-header { margin-bottom: 1.5rem; }
+  .brands-track-wrapper { overflow: hidden; position: relative; }
+  .brands-track-wrapper::before,
+  .brands-track-wrapper::after { content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 1; }
+  .brands-track-wrapper::before { left: 0; background: linear-gradient(to right, var(--wm-blue), transparent); }
+  .brands-track-wrapper::after { right: 0; background: linear-gradient(to left, var(--wm-blue), transparent); }
+  .brands-track { display: flex; align-items: center; gap: 3rem; width: max-content; animation: brands-scroll 28s linear infinite; }
+  .brands-track-wrapper:hover .brands-track { animation-play-state: paused; }
+  @keyframes brands-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .brands-track { animation-play-state: paused; } }
+  .brand-item { display: flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 0.5rem 1rem; }
+  .brand-logo { height: 36px; width: auto; max-width: 120px; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.75; transition: opacity 0.2s; }
+  .brands-track-wrapper:hover .brand-logo { opacity: 1; }
+  .brand-name { color: rgba(255,255,255,0.75); font-size: 0.9375rem; font-weight: 500; white-space: nowrap; }
   .form-layout { max-width: 800px; }
   .form-fieldset { border: 1px solid var(--wm-border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem; }
   .form-fieldset legend { font-weight: 600; color: var(--wm-blue); padding: 0 0.5rem; }

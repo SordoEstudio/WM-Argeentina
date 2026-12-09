@@ -20,75 +20,42 @@
 
 ---
 
-## 2. Pendientes — tarea técnica interna (Harvi)
+## 2. Tareas técnicas internas ✅ implementadas
 
-### 2.1 Contacto — campos faltantes del doc
+### 2.1 Contacto — campos ✅
 
-El formulario actual no tiene estos campos que el doc define:
+Formulario tiene: Nombre *, Institución *, Cargo, Provincia (select 24 provincias), Email *, Teléfono, Solución de interés (select líneas), Empresa representada (select fabricantes), Tipo de consulta, Mensaje *. Aviso fabricante internacional con link a Su Socio.
 
-| Campo | Tipo sugerido | Nota |
-|---|---|---|
-| Institución / empresa | text | Obligatorio |
-| Cargo | text | Opcional |
-| Provincia | select (24 provincias ARG) | Opcional |
-| Teléfono | tel | Opcional |
-| Solución de interés | select (10 líneas) | Opcional |
-| Empresa representada | select (fabricantes) | Opcional |
+### 2.2 Su Socio — sección Tecnología ✅
 
-Además: agregar nota/link antes del form indicando que fabricantes internacionales deben ir a "Su Socio en Argentina".
+Formulario tiene 3 fieldsets: **Empresa** (Nombre *, País *, Website, Mercados actuales) · **Contacto** (Nombre *, Cargo, Email *, Teléfono) · **Tecnología** (Área, Descripción *, Presencia en Argentina, Certificaciones, Mercados comerciales).
 
-### 2.2 Su Socio en Argentina — sección Tecnología del formulario
+### 2.3 Servicios — tarjetas simples (sin acordeón)
 
-El formulario actual tiene Empresa (Nombre, País) y Contacto (Nombre, Email).  
-El doc agrega:
+Tarjetas estáticas: ícono + nombre + body (o summary si body es TODO-CLIENTE). Acordeón descartado por decisión de diseño.
 
-| Sección | Campos nuevos |
-|---|---|
-| Empresa | Website, Mercados actuales |
-| Contacto | Cargo, Teléfono |
-| **Tecnología (sección nueva)** | Área, Descripción, Presencia actual en Argentina, Certificaciones o Aprobaciones, Mercados donde se comercializa |
+### 2.4 Trabajá con Nosotros — textos ✅
 
-### 2.3 Servicios — contenido expandible
-
-El doc dice: "Cada servicio puede expandirse dentro de la misma página."  
-Actualmente los servicios son tarjetas estáticas sin acordeón ni expand.  
-Implementar acordeón o sección expandible por servicio.
-
-### 2.4 Trabajá con Nosotros — textos
-
-Textos del doc listos para implementar (no requieren entrega del cliente):
-
-**Hero:**  
-> Ser parte de WM es ser parte de una cadena de valor que contribuye a mejorar la vida de las personas.
-
-**Párrafo de apertura:**  
-> Nuestro trabajo acerca tecnología a bioquímicos, médicos, laboratorios y bancos de sangre. Entendemos que detrás de nuestro trabajo hay un paciente, una familia esperando un resultado; un médico para tomar decisiones. Buscamos personas que quieran aportar conocimiento, compromiso y profesionalismo a una actividad donde la calidad importa pero por sobre todo la empatía con las personas.
-
-**Texto apertura formulario:**  
-> Sumate a una cadena de valor que contribuye a mejorar la vida de las personas. En WM Argentina trabajamos acercando tecnología y conocimiento a laboratorios, profesionales e instituciones de salud. Buscamos personas que quieran desarrollarse en una compañía donde la especialización, el compromiso y la calidad forman parte de nuestro trabajo cotidiano. Envianos un mail y adjuntanos tu CV.
-
-**CTA:** "Quiero ser parte de WM" (actual difiere)
+Hero, párrafo de cultura, texto de apertura del formulario y CTA "Quiero ser parte de WM" implementados con textos del doc.
 
 ---
 
-## 3. Requieren decisión antes de implementar
+## 3. Decisiones
 
-| ID | Página | Pregunta | Opciones | Ref. |
-|---|---|---|---|---|
-| D-17 | Contacto | ¿Cuáles son las opciones de "Tipo de consulta"? | A definir por WM | P-24 |
-| — | Contacto | ¿Los campos nuevos (Cargo, Provincia, etc.) son obligatorios u opcionales? | Propuesta: todos opcionales menos Institución | — |
-| — | Su Socio | ¿Los campos de Tecnología son obligatorios? ¿O el formulario es de un solo paso? | — | P-25 |
-| D-11 | Formularios | ¿A qué mail(es) llegan las consultas de Contacto? ¿Y las de Su Socio? | A definir por WM | P-24, P-25 |
-| — | Catálogo | ¿Mejorar UX de reactivos en equipamiento abierto? (doble recorrido del doc) | Podría ser un filtro "Compatibilidad: abierta" en la grilla | D-21 |
+| ID | Página | Pregunta | Decisión |
+|---|---|---|---|
+| D-17 ✅ | Contacto | Opciones de "Tipo de consulta" | Propuestas implementadas (cliente las modifica): Información sobre productos o equipos · Solicitud de cotización · Soporte técnico posventa · Capacitación y formación · Consulta comercial / distribución · Otra consulta |
+| — ✅ | Contacto | Campos nuevos obligatorios u opcionales | **Opcionales** — solo Nombre, Institución y Email son obligatorios |
+| — ✅ | Su Socio | Campos Tecnología obligatorios | **Opcionales** — solo Nombre empresa, País, Nombre contacto, Email y Descripción son obligatorios |
+| D-11 ⬜ | Formularios | ¿A qué mail llegan las consultas? | **Todos al mismo mail** — a confirmar por WM (P-24). Por ahora `TODO-CLIENTE` en sink |
+| — ⬜ | Catálogo | ¿Mejorar UX de reactivos en equipamiento abierto? | A definir. Propuesta: filtro "Compatibilidad: abierta" en grilla de catálogo (D-21) |
 
 ---
 
-## Prioridad sugerida de implementación
+## Pendientes
 
-| Prioridad | Tarea | Bloquea |
+| Ref. | Qué falta | Bloquea |
 |---|---|---|
-| 🔴 Alta | Campos faltantes en formulario Contacto (§2.1) | Funcionalidad de contacto completa |
-| 🔴 Alta | Textos de Trabajá con Nosotros (§2.4) | Contenido visible sin cliente |
-| 🟡 Media | Sección Tecnología en Su Socio (§2.2) | Formulario B2B completo |
-| 🟡 Media | Acordeón en Servicios (§2.3) | UX del doc |
-| 🟢 Baja | Todo §1 | Depende del cliente — no bloqueante para dev |
+| D-11 | Confirmar mail destino de formularios (P-24) | Notificaciones en producción |
+| D-21 | Decidir UX reactivos equipamiento abierto | Mejora catálogo |
+| §1 | Todo — depende del cliente | Contenido real |
