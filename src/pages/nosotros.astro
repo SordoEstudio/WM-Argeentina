@@ -35,16 +35,21 @@ const valores: { nombre: string; texto: string; icon: string }[] = [
     </div>
   </section>
 
-  <!-- Modelo (RF-30) -->
+  <!-- Intro / modelo (RF-30) -->
   <section class="section" aria-labelledby="modelo-heading">
     <div class="container content-grid">
       <div>
-        <h2 id="modelo-heading">
-          Nuestro modelo
-          <ContentTag status="falta" label="Falta texto" note="Descripción del modelo WM Argentina (red de representación y valor diferencial)" />
-        </h2>
-        <p class="review-placeholder">Descripción del modelo de WM Argentina — a completar por el equipo.</p>
-        <p class="review-placeholder">Hablar de la red de representación y el valor diferencial.</p>
+        <h2 id="modelo-heading">Quiénes somos</h2>
+        <p>
+          Más de 30 años de trayectoria, presencia en todo el país y un equipo de profesionales
+          especializados respaldan nuestro compromiso con la calidad, bajo certificaciones y
+          habilitaciones vigentes.
+        </p>
+        <p>
+          Acercamos tecnología y conocimiento para contribuir a diagnósticos confiables y
+          decisiones clínicas más seguras. Ofrecemos soluciones integrales para laboratorios de
+          análisis clínicos y bancos de sangre, con tecnología internacional y soporte especializado.
+        </p>
       </div>
     </div>
   </section>
@@ -94,17 +99,17 @@ const valores: { nombre: string; texto: string; icon: string }[] = [
       <div class="mvp-grid">
         <div class="mvp-card">
           <Icon name="lucide:target" size={32} class="mvp-icon" aria-hidden="true" />
-          <h3>Misión <ContentTag status="ok" label="Confirmado" /></h3>
+          <h3>Misión</h3>
           <p>{mision}</p>
         </div>
         <div class="mvp-card">
           <Icon name="lucide:eye" size={32} class="mvp-icon" aria-hidden="true" />
-          <h3>Visión <ContentTag status="ok" label="Confirmado" /></h3>
+          <h3>Visión</h3>
           <p>{vision}</p>
         </div>
         <div class="mvp-card">
           <Icon name="lucide:heart" size={32} class="mvp-icon" aria-hidden="true" />
-          <h3>Propósito <ContentTag status="ok" label="Confirmado" /></h3>
+          <h3>Propósito</h3>
           <p>{proposito}</p>
         </div>
       </div>
@@ -218,7 +223,7 @@ const valores: { nombre: string; texto: string; icon: string }[] = [
     align-items: center;
     gap: 0.75rem;
     padding: 0.875rem 1.25rem;
-    background: rgba(0, 79, 146, 0.9);
+    background: color-mix(in srgb, var(--wm-blue) 92%, transparent);
     border-radius: var(--radius);
     color: #fff;
   }
