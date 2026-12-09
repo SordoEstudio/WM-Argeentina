@@ -13,8 +13,8 @@ Estados: ⬜ pedido · 🟨 recibido, falta validar · ✅ validado. "Mientras t
 | ID | Pedido | Para qué | Mientras tanto | Bloquea | Estado |
 |---|---|---|---|---|---|
 | P-01 | **Archivos vectoriales originales** (SVG/AI/EPS): isologotipo horizontal y vertical, con y sin pie, en las 4 versiones (color, negativo, B/N, B/N negativo); isotipo solo (color/blanco/negro); ícono/favicon; formas decorativas A.09 | Usar el logo real sin redibujarlo (B.03) | Componente `Logo` con placeholder rotulado | Salida a producción | ⬜ |
-| P-02 | **Confirmar colores institucionales.** El manual declara `#2a4f8e` y `#4d8f95` (CMYK C95 M78 Y19 K0 / C86 M28 Y45 K0), pero los archivos del propio manual usan `#004f92` y `#009298`. Se usan estos últimos (ver `06` §4); confirmar que es lo correcto | Coherencia entre logo y sitio | `#004f92` / `#009298` | Nada (informativo); cambiar 2 líneas si el cliente prefiere los declarados | ⬜ |
-| P-03 | **Tipografía web y neutros.** Confirmar Ubuntu como fuente de texto (el manual no define una) y definir grises/color de texto | Consistencia visual | Ubuntu + neutros provisorios en `tokens.css` | Cierre de diseño | ⬜ |
+| P-02 | **Confirmar colores institucionales.** | Coherencia entre logo y sitio | — | Nada | ✅ `#2a4f8e` / `#4d8f95` (09/12/2026) |
+| P-03 | **Tipografía web.** | Consistencia visual | — | Cierre de diseño | ✅ Century Gothic + Arial (09/12/2026) |
 | P-04 | **Tamaño mínimo del logo en pantalla** (px) y cuándo usar versión con/sin pie de marca (el manual solo da 40 mm para impresión) | Header, footer, mobile | Sin pie en tamaños chicos | Cierre de diseño | ⬜ |
 | P-05 | Avisar errores del manual: textos "Palo Alto" en A.03/A.04 y muestra vacía de "Tipografía incorrecta" en B.03 | Corrección del manual | — | Nada | ⬜ |
 

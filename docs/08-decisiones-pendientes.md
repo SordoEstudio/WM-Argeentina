@@ -14,8 +14,8 @@ Regla del proyecto: **preguntar antes de suponer**. Todo lo abierto se lista ac�
 | T-06 | Regla: no hacer push sin pedido previo; siempre preguntar antes de suponer | 21/09/2026 | Pablo (resp. 13) |
 | T-07 | Skills: instalar `find-skills` y buscar skills oficiales o con respaldo en descargas (`docs/10-skills-externas.md`) | 21/09/2026 | Pablo (resp. 13) |
 | T-08 | Pasos finales pre-publicación de seguridad, rendimiento y responsive (`docs/09-checklist-prepublicacion.md`) | 21/09/2026 | Pablo (resp. 14) |
-| T-09 | **Colores:** se usan los reales del vector del manual (`#004f92`, `#009298`) por ser más precisos; los declarados (`#2a4f8e`, `#4d8f95`) quedan documentados como referencia en `06` §4 y en `tokens.css`. Se pide confirmación informativa (P-02) | 21/09/2026 | Pablo (resp. 1) |
-| T-10 | **Tipografía web:** Ubuntu, documentando que el manual no define fuente de texto (P-03) | 21/09/2026 | Pablo (resp. 2) |
+| T-09 | **Colores confirmados (P-02 ✅):** `#2a4f8e` (azul) y `#4d8f95` (teal) — valores declarados en A.07. Los colores del vector del PDF (`#004f92`, `#009298`) quedan solo como referencia en `06` §4 | 09/12/2026 | Pablo |
+| T-10 | **Tipografía confirmada (P-03 ✅):** Century Gothic (pie de marca) + Arial (logotipo/texto) — según manual de marca. Font stack: `"Century Gothic", "Trebuchet MS", Arial, sans-serif` | 09/12/2026 | Pablo |
 | T-11 | Errores del manual (textos "Palo Alto", muestra vacía en B.03): se avisa al cliente (P-05) | 21/09/2026 | Pablo (resp. 3) |
 | T-12 | El Google Doc es la versión final; las notas del redactor son criterio editorial, no texto publicable; se respeta el trato de cada sección (vos / usted) | 21/09/2026 | Pablo (resp. 4) |
 | T-13 | Trayectoria: se usa "+30 años" (documento nuevo) | 21/09/2026 | Pablo (resp. 5) |

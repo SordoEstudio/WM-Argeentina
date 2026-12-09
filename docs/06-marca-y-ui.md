@@ -30,19 +30,14 @@ Composición: **isotipo** (una "W" hecha con tres formas, teal y azul) + **logot
 
 ## 4. Colores
 
-**Decisión (T-09): el sitio usa los colores reales de los archivos del manual; los valores que el manual declara quedan documentados como referencia.**
+**Colores confirmados por el cliente (P-02 ✅): se usan los valores declarados en el manual (A.07).**
 
-| Rol | Declarado en el manual (A.07) | Valor real en el vector del manual | Uso en el sitio |
-|---|---|---|---|
-| Principal (azul) — "debe predominar" | CMYK C95 M78 Y19 K0 · RGB 42, 79, 142 · `#2a4f8e` | RGB 0, 79, 146 · **`#004f92`** | **`#004f92`** |
-| Secundario (teal) — fondos y elementos secundarios | CMYK C86 M28 Y45 K0 · RGB 77, 144, 150 · `#4d8f95` | RGB 0, 146, 152 · **`#009298`** | **`#009298`** |
+| Rol | Valor (A.07) | CSS token |
+|---|---|---|
+| Principal (azul) — "debe predominar" | CMYK C95 M78 Y19 K0 · RGB 42, 79, 142 · **`#2a4f8e`** | `--wm-blue` |
+| Secundario (teal) — fondos y elementos secundarios | CMYK C86 M28 Y45 K0 · RGB 77, 143, 149 · **`#4d8f95`** | `--wm-teal` |
 
-**Por qué los reales son más precisos:** se extrajeron directamente del PDF (relleno vectorial en RGB, con `pdfplumber`, en las páginas A.01 y A.07). Son exactamente los colores con que están dibujados el isotipo (47 y 18 objetos en A.01) y los bloques de color de A.07. Un sitio con los colores declarados no coincidiría con el logo: en especial el teal declarado es visiblemente más apagado.
-
-Otras observaciones sobre lo declarado:
-- El RGB y el HEX del secundario difieren entre sí por 1 punto (77,144,150 vs `#4d8f95` = 77,143,149).
-- El CMYK declarado es el valor de impresión: no se convierte al sitio.
-- El cliente puede confirmar o preferir los declarados (**P-02**); en ese caso se cambian solo dos líneas de `tokens.css`. Los declarados se conservan allí como `--wm-*-declared`, sin uso.
+Referencia: los colores extraídos del vector del PDF eran `#004f92` / `#009298` (más saturados). Se descartan por indicación del cliente.
 
 ### Contraste (WCAG, calculado)
 

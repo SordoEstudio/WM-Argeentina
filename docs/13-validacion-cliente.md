@@ -160,20 +160,17 @@ Las 6 líneas sin productos necesitan contenido antes de publicar. Si alguna no 
 
 | # | Fabricante | Estado | Logo (color + B/N) | País | Sitio web | Líneas | Autorización uso logo | Est. |
 |---|---|---|---|---|---|---|---|---|
-| 1 | HORIBA | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ Japón | ⬜ | Hematología | ⬜ | 🟨 |
-| 2 | Instrumentation Laboratory | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ EE.UU. | ⬜ | Hemostasia | ⬜ | 🟨 |
-| 3 | DiaSorin | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ Italia | ⬜ | Inmunología | ⬜ | 🟨 |
-| 4 | iLine Microsystems | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ España | ⬜ | Hemostasia | ⬜ | 🟨 |
-| 5 | Abbott | ✅ Confirmado | ⬜ Logo en alta | ✅ EE.UU. | ⬜ | Biología Molecular | ⬜ | 🟨 |
-| 6 | Alifax | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 7 | Biokit | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 8 | Medical System | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 9 | Ortho | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 10 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 11 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 12 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1 | HORIBA | ✅ Confirmado (datos PDF) | 🟨 Logo local disponible | ✅ Japón | ⬜ | Hematología | ⬜ | 🟨 |
+| 2 | Instrumentation Laboratory | ✅ Confirmado (datos PDF) | 🟨 Logo local disponible | ✅ EE.UU. | ⬜ | Hemostasia | ⬜ | 🟨 |
+| 3 | DiaSorin | ✅ Confirmado (datos PDF) | 🟨 Logo local disponible | ✅ Italia | ⬜ | Inmunología | ⬜ | 🟨 |
+| 4 | iLine Microsystems | ✅ Confirmado (datos PDF) | 🟨 Logo local disponible | ✅ España | ⬜ | Hemostasia | ⬜ | 🟨 |
+| 5 | Abbott | ✅ Confirmado | 🟨 Logo local disponible | ✅ EE.UU. | ⬜ | Biología Molecular | ⬜ | 🟨 |
+| 6 | Alifax | ⚠️ PROVISORIA — confirmar vigencia | 🟨 Logo local disponible | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 7 | Biokit | ⚠️ PROVISORIA — confirmar vigencia | 🟨 Logo local disponible | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 8 | B Medical Systems | ⚠️ PROVISORIA — confirmar vigencia | 🟨 Logo local disponible | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 9 | Quidel Ortho | ⚠️ PROVISORIA — confirmar vigencia | 🟨 Logo local disponible | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-**Para los 5 fabricantes confirmados (1–5):** los datos del catálogo ya están cargados, pero falta el logo en alta resolución y la confirmación de autorización para usar el logo en el sitio.
+**9 fabricantes en el sitio.** Logos locales disponibles para todos. Pendiente: confirmar vigencia de los 4 provisorios (6–9), autorización de uso de logo para los 9, y si hay empresas adicionales a agregar.
 
 ---
 
@@ -299,7 +296,7 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 | Home banners | ⬜ Ninguno real |
 | Nosotros — texto y fotos | ⬜ Texto no confirmado, fotos no entregadas |
 | Servicios — texto de los 6 | ⬜ Solo títulos |
-| Fabricantes 6–12 | ⬜ 4 provisorios sin confirmar, 3 sin identificar |
+| Fabricantes 6–9 | ⬜ 4 provisorios — logos cargados, falta confirmar vigencia y autorización |
 | Imágenes hematología (11 productos) | ⬜ Todos con placeholder |
 | Imágenes inmunología (8 productos) | ⬜ Sin imágenes asignadas |
 | Líneas sin productos (6 líneas) | ⬜ Sin datos |

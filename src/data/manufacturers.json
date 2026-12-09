@@ -3,7 +3,7 @@
     "id": "alifax",
     "slug": "alifax",
     "name": "Alifax",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_ALI.png",
+    "logo": "/images/manufacturers/alifax.png",
     "order": 1,
     "provisional": true,
     "note": "TODO-CLIENTE: confirmar representación vigente, logo y líneas (P-07)"
@@ -12,7 +12,7 @@
     "id": "horiba",
     "slug": "horiba",
     "name": "Horiba",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_HORI.png",
+    "logo": "/images/manufacturers/horiba.svg",
     "country": "Japón",
     "order": 2,
     "provisional": false,
@@ -22,7 +22,7 @@
     "id": "instrumentation-laboratory",
     "slug": "instrumentation-laboratory",
     "name": "Instrumentation Laboratory",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_LAB.png",
+    "logo": "/images/manufacturers/instrumentation-laboratory.png",
     "country": "Estados Unidos",
     "order": 3,
     "provisional": false
@@ -31,7 +31,7 @@
     "id": "diasorin",
     "slug": "diasorin",
     "name": "DiaSorin",
-    "logo": "",
+    "logo": "/images/manufacturers/diasorin.svg",
     "country": "Italia",
     "order": 4,
     "provisional": false,
@@ -41,7 +41,7 @@
     "id": "iline-microsystems",
     "slug": "iline-microsystems",
     "name": "iLine Microsystems",
-    "logo": "",
+    "logo": "/images/manufacturers/iline-microsystems.svg",
     "country": "España",
     "order": 5,
     "provisional": false,
@@ -51,7 +51,7 @@
     "id": "biokit",
     "slug": "biokit",
     "name": "Biokit",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_BIO.png",
+    "logo": "/images/manufacturers/biokit.png",
     "order": 6,
     "provisional": true,
     "note": "TODO-CLIENTE: confirmar representación vigente (P-07)"
@@ -59,8 +59,8 @@
   {
     "id": "medical-system",
     "slug": "medical-system",
-    "name": "Medical System",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_MEDI.png",
+    "name": "B Medical Systems",
+    "logo": "/images/manufacturers/b-medical-systems.svg",
     "order": 7,
     "provisional": true,
     "note": "TODO-CLIENTE: confirmar representación vigente (P-07)"
@@ -68,8 +68,8 @@
   {
     "id": "ortho",
     "slug": "ortho",
-    "name": "Ortho",
-    "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_ORTHO.png",
+    "name": "Quidel Ortho",
+    "logo": "/images/manufacturers/ortho.svg",
     "order": 8,
     "provisional": true,
     "note": "TODO-CLIENTE: confirmar representación vigente (P-07)"
@@ -83,32 +83,5 @@
     "order": 9,
     "provisional": false,
     "note": "Fabricante de sistemas de diagnóstico molecular Abbott m2000 y Alinity m"
-  },
-  {
-    "id": "empresa-representada-10",
-    "slug": "empresa-representada-10",
-    "name": "Empresa Representada 10",
-    "logo": "",
-    "order": 10,
-    "provisional": true,
-    "note": "TODO-CLIENTE: empresa a confirmar (P-07)"
-  },
-  {
-    "id": "empresa-representada-11",
-    "slug": "empresa-representada-11",
-    "name": "Empresa Representada 11",
-    "logo": "",
-    "order": 11,
-    "provisional": true,
-    "note": "TODO-CLIENTE: empresa a confirmar (P-07)"
-  },
-  {
-    "id": "empresa-representada-12",
-    "slug": "empresa-representada-12",
-    "name": "Empresa Representada 12",
-    "logo": "",
-    "order": 12,
-    "provisional": true,
-    "note": "TODO-CLIENTE: empresa a confirmar (P-07)"
   }
 ]

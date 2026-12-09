@@ -39,13 +39,13 @@ Cada ítem tiene:
 
 ### 1.3 Fabricantes representados 🔴
 
+**Logos locales disponibles (9 empresas):** Alifax, Horiba, Instrumentation Laboratory, DiaSorin, iLine Microsystems, Biokit, B Medical Systems, Quidel Ortho, Abbott.
+
 | Item | Estado | Responsable |
 |---|---|---|
-| Confirmar que las 4 marcas provisorias del sitio anterior siguen vigentes: **Alifax, Biokit, Medical System, Ortho** | ⬜ | 🟧 WM |
-| Identificar las 3 marcas restantes para completar las 12 del documento | ⬜ | 🟧 WM |
-| Logo en alta resolución (color + versión clara/oscura) para los **12 fabricantes** | ⬜ | 🟧 WM |
-| Autorización del fabricante para usar su logo en el sitio de WM (para cada uno) | ⬜ | 🟧 WM |
-| Logo en alta resolución para: HORIBA, Instrumentation Laboratory, DiaSorin, iLine, Abbott (5 ya confirmados, falta logo en alta) | ⬜ | 🟧 WM |
+| Confirmar que las 4 marcas provisorias del sitio anterior siguen vigentes: **Alifax, Biokit, B Medical Systems, Quidel Ortho** | ⬜ | 🟧 WM |
+| Autorización del fabricante para usar su logo en el sitio (para los 9) | ⬜ | 🟧 WM |
+| Logo en alta resolución (color + versión clara/oscura) — los actuales son los de uso interno/web, confirmar si son aptos para publicación | ⬜ | 🟧 WM |
 
 ### 1.4 Catálogo — imágenes faltantes 🔴
 
