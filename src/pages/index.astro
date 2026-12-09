@@ -8,6 +8,14 @@ import { getCollection, getEntry } from 'astro:content';
 const linesRaw = await getCollection('lines');
 const lines = linesRaw.sort((a, b) => a.data.order - b.data.order);
 
+const manufacturersRaw = await getCollection('manufacturers');
+const manufacturers = manufacturersRaw.sort((a, b) => a.data.order - b.data.order);
+
+const postsRaw = await getCollection('posts');
+const latestPosts = postsRaw
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
+  .slice(0, 3);
+
 // Banners editables (RF-04, SPEC §5, D-24)
 const homePage = await getEntry('pages', 'home-es');
 const banners = (homePage?.data.blocks as {
@@ -96,6 +104,27 @@ const orgStructuredData = {
     </div>
   </section>
 
+  <!-- Carrusel de logos — Empresas que confían en WM -->
+  <section class="section-brands" aria-label="Empresas que confían en WM Argentina">
+    <div class="brands-label">Empresas que confían en WM</div>
+    <div class="brands-track-wrapper" aria-hidden="true">
+      <div class="brands-track">
+        {[...manufacturers, ...manufacturers].map((m) => (
+          <div class="brand-item">
+            <img
+              src={m.data.logo}
+              alt={m.data.name}
+              height="36"
+              loading="lazy"
+              decoding="async"
+              class="brand-logo"
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- Banners editables (RF-04, SPEC §5) — debajo del hero -->
   {banners.length > 0 && (
     <section class="section-banners" aria-labelledby="banners-heading">
@@ -149,6 +178,36 @@ const orgStructuredData = {
             <a href={`/soluciones/${line.data.slug}`} class="line-card">
               <span class="line-card__name">{line.data.name}</span>
               <Icon name="lucide:arrow-right" size={18} class="line-card__arrow" aria-hidden="true" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Novedades y Conocimiento — últimas 3 publicaciones -->
+  <section class="section-posts" aria-labelledby="posts-heading">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <h2 id="posts-heading" class="section-title">Novedades y Conocimiento</h2>
+          <p class="section-lead">Casos de éxito, eventos y contenido científico del sector diagnóstico.</p>
+        </div>
+        <a href="/novedades" class="see-all-link">Ver todas →</a>
+      </div>
+      <ul class="posts-grid" role="list">
+        {latestPosts.map((post) => (
+          <li>
+            <a href={`/novedades/${post.data.slug}`} class="post-card">
+              <div class="post-card__meta">
+                <span class="post-card__cat">{post.data.category}</span>
+                <time class="post-card__date" datetime={post.data.date}>
+                  {new Date(post.data.date + 'T12:00:00').toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })}
+                </time>
+              </div>
+              <h3 class="post-card__title">{post.data.title}</h3>
+              <p class="post-card__excerpt">{post.data.excerpt}</p>
+              <span class="post-card__cta" aria-hidden="true">Leer más →</span>
             </a>
           </li>
         ))}
@@ -514,5 +573,203 @@ const orgStructuredData = {
   .line-card__arrow {
     color: var(--wm-teal);
     flex-shrink: 0;
+  }
+
+  /* ─── Carrusel de logos ─────────────────────────────────── */
+  .section-brands {
+    background: var(--wm-blue);
+    padding-block: 1.5rem;
+    overflow: hidden;
+  }
+
+  .brands-label {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+  }
+
+  .brands-track-wrapper {
+    overflow: hidden;
+    position: relative;
+  }
+
+  .brands-track-wrapper::before,
+  .brands-track-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 80px;
+    z-index: 1;
+  }
+
+  .brands-track-wrapper::before {
+    left: 0;
+    background: linear-gradient(to right, var(--wm-blue), transparent);
+  }
+
+  .brands-track-wrapper::after {
+    right: 0;
+    background: linear-gradient(to left, var(--wm-blue), transparent);
+  }
+
+  .brands-track {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    width: max-content;
+    animation: brands-scroll 28s linear infinite;
+  }
+
+  .brands-track-wrapper:hover .brands-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes brands-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .brands-track { animation-play-state: paused; }
+  }
+
+  .brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 0.5rem 1rem;
+  }
+
+  .brand-logo {
+    height: 36px;
+    width: auto;
+    max-width: 120px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.75;
+    transition: opacity 0.2s;
+  }
+
+  .brands-track-wrapper:hover .brand-logo {
+    opacity: 1;
+  }
+
+  /* ─── Novedades ─────────────────────────────────────────── */
+  .section-posts {
+    padding-block: 4rem;
+    background: var(--wm-bg-soft);
+  }
+
+  .section-header-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .section-header-row .section-title {
+    margin-bottom: 0.25rem;
+  }
+
+  .see-all-link {
+    color: var(--wm-blue);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .see-all-link:hover {
+    color: var(--wm-teal);
+  }
+
+  .posts-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .post-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.5rem;
+    background: var(--wm-bg);
+    border: 1px solid var(--wm-border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--wm-text);
+    transition: border-color 0.15s, box-shadow 0.15s;
+    height: 100%;
+  }
+
+  .post-card:hover {
+    border-color: var(--wm-blue);
+    box-shadow: 0 4px 16px rgba(42, 79, 142, 0.1);
+  }
+
+  .post-card__meta {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .post-card__cat {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--wm-teal);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+  }
+
+  .post-card__date {
+    font-size: 0.8125rem;
+    color: var(--wm-text-muted);
+  }
+
+  .post-card__title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--wm-blue);
+    margin: 0;
+  }
+
+  .post-card__excerpt {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--wm-text-muted);
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .post-card__cta {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--wm-blue);
+    margin-top: auto;
+  }
+
+  .post-card:hover .post-card__cta {
+    color: var(--wm-teal);
   }
 </style>
