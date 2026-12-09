@@ -13,9 +13,10 @@
     "slug": "horiba",
     "name": "Horiba",
     "logo": "https://www.wmargentina.com.ar/wp-content/themes/WMArgentina/images/marcas/WMA-logos-bco_HORI.png",
+    "country": "Japón",
     "order": 2,
-    "provisional": true,
-    "note": "TODO-CLIENTE: confirmar representación vigente, logo y líneas (P-07)"
+    "provisional": false,
+    "note": "Fabricante de analizadores hematológicos Yumizen (H2500, T6000, P8000, SPS, HELO) y morfología digital CellaVision"
   },
   {
     "id": "instrumentation-laboratory",
@@ -74,13 +75,14 @@
     "note": "TODO-CLIENTE: confirmar representación vigente (P-07)"
   },
   {
-    "id": "empresa-representada-09",
-    "slug": "empresa-representada-09",
-    "name": "Empresa Representada 09",
-    "logo": "",
+    "id": "abbott",
+    "slug": "abbott",
+    "name": "Abbott",
+    "logo": "/images/manufacturers/abbott.png",
+    "country": "Estados Unidos",
     "order": 9,
-    "provisional": true,
-    "note": "TODO-CLIENTE: empresa a confirmar (P-07)"
+    "provisional": false,
+    "note": "Fabricante de sistemas de diagnóstico molecular Abbott m2000 y Alinity m"
   },
   {
     "id": "empresa-representada-10",

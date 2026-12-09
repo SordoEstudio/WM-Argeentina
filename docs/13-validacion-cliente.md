@@ -1,244 +1,311 @@
 # Validación de contenido — WM Argentina Web
 
-Documento para que el equipo de WM Argentina **revise, complete y valide** el contenido de cada página del sitio nuevo antes de publicar.
+Documento para que el equipo de WM Argentina **revise, complete y valide** el contenido del sitio nuevo antes de publicar.
+
+**Versión:** 2026-12-09  
+**Estado del catálogo:** 86 productos cargados con datos reales de fabricante (IL, iLine, DiaSorin, HORIBA, Abbott) — verificados contra PDFs oficiales. Ver detalle en §4.
 
 ## Cómo usar este documento
 
-Cada sección tiene una tabla con tres columnas:
-- **Dato / Elemento**: qué necesita el sitio
-- **Provisorio (origen)**: lo que tenemos cargado ahora y de dónde viene. **Tiene que validarse o reemplazarse antes de publicar.**
-- **Qué entregarnos**: qué tiene que confirmar o mandar el equipo de WM
-
-Los ítems marcados `TODO-CLIENTE` son **provisorios**: se muestran en el desarrollo pero no pueden publicarse sin confirmación explícita.
-
-**Prioridad de salida a producción:** todas las filas visibles en el sitio deben estar en ✅ antes de publicar.
+- **Dato / Elemento:** qué necesita el sitio
+- **Provisorio / actual:** lo que hay cargado ahora y de dónde viene
+- **Qué entregarnos / confirmar:** qué tiene que hacer el equipo de WM
 
 Estados: ⬜ pendiente · 🟨 recibido, falta validar · ✅ validado
 
+Todos los ítems marcados ⬜ que son visibles en el sitio **bloquean la salida a producción**.
+
 ---
 
-## 0. Datos globales (footer, página de contacto, datos estructurados)
+## 0. Datos globales (footer, contacto, datos estructurados)
 
-| # | Dato | Provisorio (origen) | Qué entregarnos | Est. |
+| # | Dato | Actual | Qué necesitamos | Est. |
 |---|---|---|---|---|
-| 0.1 | Dirección sede central | Angel Peluffo 3944, CABA (C1202ABB) — *sitio actual* | Confirmar dirección y código postal vigentes | ⬜ |
-| 0.2 | Teléfonos | (54.11) 4982.8500 / 4982.1455 — *sitio actual* | Confirmar números vigentes | ⬜ |
-| 0.3 | Horario de atención | Lunes a viernes, 8–17 hs — *sitio actual* | Confirmar | ⬜ |
-| 0.4 | Dirección y teléfono **sede Mendoza** | Solo "Mendoza" — sin dirección ni teléfono | Dirección completa, teléfono, horario local | ⬜ |
-| 0.5 | Dirección y teléfono **sede Tandil** | Solo "Tandil" — sin dirección ni teléfono | Dirección completa, teléfono, horario local | ⬜ |
-| 0.6 | Mail comercial general | — (no estaba en el sitio actual) | Mail de contacto para mostrar públicamente | ⬜ |
-| 0.7 | Mail atención al cliente | atencionalcliente@wmargentina.com.ar — *sitio actual* | Confirmar que sigue activo | ⬜ |
-| 0.8 | Mail servicio técnico | stecnico@wmargentina.com.ar — *sitio actual* | Confirmar que sigue activo | ⬜ |
-| 0.9 | Mail pedidos | pedidos@wmargentina.com.ar — *sitio actual* | Confirmar que sigue activo | ⬜ |
-| 0.10 | Redes sociales | No detectadas en el sitio actual | LinkedIn, Instagram, Facebook u otras (URL completa de cada perfil) | ⬜ |
+| 0.1 | Dirección sede central | Angel Peluffo 3944, CABA — *sitio anterior* | Confirmar dirección y código postal vigentes | ⬜ |
+| 0.2 | Teléfonos | (54.11) 4982.8500 / 4982.1455 — *sitio anterior* | Confirmar que siguen vigentes | ⬜ |
+| 0.3 | Horario de atención | Lun–Vie 8–17 hs — *sitio anterior* | Confirmar | ⬜ |
+| 0.4 | Dirección y teléfono **sede Mendoza** | Solo "Mendoza", sin datos | Dirección completa, teléfono, horario local | ⬜ |
+| 0.5 | Dirección y teléfono **sede Tandil** | Solo "Tandil", sin datos | Dirección completa, teléfono, horario local | ⬜ |
+| 0.6 | Mail comercial público | No publicado en sitio anterior | Mail de contacto general para mostrar en footer | ⬜ |
+| 0.7 | Mail atención al cliente | atencionalcliente@wmargentina.com.ar | Confirmar que sigue activo | ⬜ |
+| 0.8 | Mail servicio técnico | stecnico@wmargentina.com.ar | Confirmar que sigue activo | ⬜ |
+| 0.9 | Mail pedidos | pedidos@wmargentina.com.ar | Confirmar que sigue activo | ⬜ |
+| 0.10 | Redes sociales | No detectadas | LinkedIn, Instagram, Facebook u otras — URL completa de cada perfil | ⬜ |
 
 ---
 
 ## 1. Home (`/`)
 
-| # | Elemento | Provisorio (origen) | Qué entregarnos | Est. |
+| # | Elemento | Actual | Qué necesitamos | Est. |
 |---|---|---|---|---|
-| 1.1 | **Banner 1** — imagen + título + texto + CTA | Imagen placeholder de ejemplo | Imagen de alta resolución, título (máx. 8 palabras), texto (2–3 líneas), 1–2 botones con su texto y destino | ⬜ |
-| 1.2 | **Banner 2** | Imagen placeholder de ejemplo | Ídem banner 1 | ⬜ |
-| 1.3 | **Banner 3** (opcional) | — | Ídem, o confirmar si van solo 2 banners | ⬜ |
-| 1.4 | Claim de trayectoria | "+30 años" ✅ confirmado en documento nuevo | — | ✅ |
-| 1.5 | Claim del sitio anterior | "Mejorando la vida a cada instante" — *sitio actual, sin confirmar* | Confirmar si este claim sigue o se reemplaza | ⬜ |
+| 1.1 | **Banner 1** — imagen + título + texto + CTA | Placeholder de ejemplo | Imagen alta resolución, título (máx. 8 palabras), texto (2–3 líneas), 1–2 botones con texto y destino | ⬜ |
+| 1.2 | **Banner 2** | Placeholder | Ídem | ⬜ |
+| 1.3 | **Banner 3** (opcional) | — | Ídem, o confirmar si van solo 2 | ⬜ |
+| 1.4 | Claim de trayectoria | "+30 años" ✅ — *documento nuevo* | — | ✅ |
+| 1.5 | Claim del sitio anterior | "Mejorando la vida a cada instante" — *sin confirmar* | Confirmar si el claim sigue o se reemplaza | ⬜ |
 
 ---
 
 ## 2. Nosotros (`/nosotros`)
 
-| # | Elemento | Provisorio (origen) | Qué entregarnos | Est. |
+| # | Elemento | Actual | Qué necesitamos | Est. |
 |---|---|---|---|---|
-| 2.1 | Texto de presentación / historia | *"Nacimos hace [X] años con el firme propósito de brindar un aporte significativo a la investigación científica…"* — *sitio actual, cifra de años reemplazada por "+30 años"* | Versión actualizada del texto, o confirmar que el texto provisorio es válido | ⬜ |
-| 2.2 | **Misión** | *"Acercar a los profesionales de la salud la más alta tecnología para el diagnóstico y tratamiento, impulsando la transparencia y la honestidad en la concreción de los negocios."* — *sitio actual* | Confirmar si es el texto vigente o enviar versión nueva | ⬜ |
-| 2.3 | **Visión** | *"Ser una empresa argentina referente en el sector de la salud, reconocida por su gestión eficiente y transparente."* — *sitio actual* | Confirmar si es el texto vigente o enviar versión nueva | ⬜ |
-| 2.4 | **Valores** | Dinamismo · Cercanía · Compromiso (texto del sitio actual) | Confirmar si estos valores y sus textos son los vigentes | ⬜ |
+| 2.1 | Texto de presentación / historia | Versión del sitio anterior | Confirmar o enviar versión actualizada | ⬜ |
+| 2.2 | Misión | Sitio anterior: *"Acercar a los profesionales de la salud la más alta tecnología para el diagnóstico y tratamiento…"* | Confirmar si es el texto vigente | ⬜ |
+| 2.3 | Visión | Sitio anterior: *"Ser una empresa argentina referente en el sector de la salud…"* | Confirmar si es el texto vigente | ⬜ |
+| 2.4 | Valores | Dinamismo · Cercanía · Compromiso — *sitio anterior* | Confirmar si estos valores y textos son vigentes | ⬜ |
 | 2.5 | Certificaciones y habilitaciones | Sin texto real | Listado de certificaciones vigentes (nombre, organismo, número si corresponde) | ⬜ |
-| 2.6 | Presencia en todo el país | Texto genérico | Dato verificable: provincias donde operan, cantidad de clientes o laboratorios atendidos | ⬜ |
-| 2.7 | Fotos institucionales | Imágenes placeholder | Fotos de sede central, equipo, instalaciones, servicio técnico — alta resolución (mínimo 1200 px de ancho) | ⬜ |
+| 2.6 | Presencia en todo el país | Texto genérico | Dato verificable: provincias, cantidad de clientes o laboratorios atendidos | ⬜ |
+| 2.7 | Fotos institucionales | Imágenes placeholder | Fotos de sede, equipo, instalaciones, servicio técnico — mínimo 1200 px de ancho | ⬜ |
 
 ---
 
-## 3. Soluciones (`/soluciones`) y detalle (`/soluciones/[linea]`)
+## 3. Soluciones (`/soluciones`)
 
-El documento de contenido menciona **10 líneas** como lista tentativa. Necesitamos confirmar cada una.
+El sitio tiene 10 líneas definidas. Necesitamos confirmar los nombres definitivos y agregar imagen de portada a cada una.
 
-| # | Línea (tentativa) | Nombre definitivo | Descripción (2–4 líneas) | Imagen de portada | Est. |
+| # | Línea actual | Nombre definitivo | Descripción (2–4 líneas) | Imagen de portada | Est. |
 |---|---|---|---|---|---|
 | 3.1 | Hemostasia | ⬜ | ⬜ | ⬜ | ⬜ |
 | 3.2 | Hematología | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.3 | Inmunoensayos | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.4 | Gases en sangre / Cuidados críticos | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.5 | Química clínica | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.6 | Test rápidos | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.7 | Biología molecular | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.8 | Banco de sangre | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.9 | Uroanálisis / Turbidimetría | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3.10 | *(a completar)* | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.3 | Inmunología | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.4 | Biología Molecular | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.5 | Anatomía Patológica | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.6 | Química Seca | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.7 | Banco de Sangre | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.8 | Diagnóstico Veterinario | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.9 | Cadena de Frío | ⬜ | ⬜ | ⬜ | ⬜ |
+| 3.10 | Sistemas Informáticos | ⬜ | ⬜ | ⬜ | ⬜ |
 
-**Mapeo de categorías del sitio actual → líneas nuevas (pendiente P-16 / D-18)**
-
-Las siguientes 12 categorías del sitio anterior tienen que asignarse a una o más de las 10 líneas nuevas:
-
-> Hematología · Inmunoensayos Heterogéneos · Coagulación · Test Rápidos · Cuidados críticos / Gases en sangre · Biología Molecular · Química clínica · Agregación plaquetaria · Uroanálisis · Inmunología · Turbidimetría · Bacteriología
+**Mapeo de categorías del sitio anterior a líneas nuevas (D-18):** las 12 categorías del sitio WordPress deben asignarse a las líneas nuevas para armar los redirects 301.
 
 ---
 
-## 4. Catálogo de productos (`/productos` y fichas)
+## 4. Catálogo de productos
 
-Todo el catálogo está cargado con **datos ficticios** como estructura de desarrollo. Nada puede publicarse sin contenido real.
+### Estado actual por línea
 
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 4.1 | **Instrumentos / plataformas** por línea | Datos ficticios | Nombre, fabricante, descripción, aplicaciones, imagen, software/conectividad, documentación técnica — por cada instrumento | ⬜ |
-| 4.2 | **Productos** (reactivos, controles, consumibles, software, accesorios) | Datos ficticios | Planilla completa en Excel/CSV (preparamos la plantilla si la necesitan) | ⬜ |
-| 4.3 | Ensayos / analitos por producto | Sin datos | Lista de analitos detectables por producto (si el buscador tiene que encontrar por analito) | ⬜ |
-| 4.4 | Brochures PDF por línea | Sin archivos | PDF comercial por cada línea | ⬜ |
-| 4.5 | Fotos de caja / producto | Sin imágenes reales | Foto de caja por cada producto | ⬜ |
-| 4.6 | Productos discontinuados | — | ¿Se muestran con etiqueta "discontinuado" o se ocultan del catálogo? | ⬜ |
+| Línea | Productos | Datos | Imágenes | Brochures | Falta |
+|---|---|---|---|---|---|
+| **Hemostasia** | 65 | ✅ Reales (IL + iLine — verificados contra PDFs) | ✅ IL: imágenes oficiales; iLine: pendiente (ver §4.1) | ✅ 2 PDFs | Ver §4.1 |
+| **Inmunología** | 8 | ✅ Reales (DiaSorin — verificados contra PDFs) | ⚠️ Falta imagen por producto (ver §4.2) | ⬜ Brochures en español | Ver §4.2 |
+| **Hematología** | 11 | ✅ Reales (HORIBA — verificados contra PDF) | ⚠️ **Todos con placeholder** (ver §4.3) | ✅ 1 PDF catálogo | Ver §4.3 |
+| **Biología Molecular** | 2 | ✅ Reales (Abbott m2000, Alinity m) | ✅ Tiene imágenes | ✅ 2 PDFs | — |
+| **Anatomía Patológica** | 0 | ⬜ Sin datos | — | — | Todo |
+| **Química Seca** | 0 | ⬜ Sin datos | — | — | Todo |
+| **Banco de Sangre** | 0 | ⬜ Sin datos | — | — | Todo |
+| **Diagnóstico Veterinario** | 0 | ⬜ Sin datos | — | — | Todo |
+| **Cadena de Frío** | 0 | ⬜ Sin datos | — | — | Todo |
+| **Sistemas Informáticos** | 0 | ⬜ Sin datos | — | — | Todo |
+
+### 4.1 Hemostasia — pendientes
+
+Los datos técnicos están verificados contra PDFs de IL e iLine. Lo que falta:
+
+| # | Elemento | Productos afectados | Qué necesitamos |
+|---|---|---|---|
+| 4.1.1 | Imagen del producto (foto de equipo/caja) | ACL Elite Pro (prd-h014), ACL Elite (prd-h015), ACL AcuStar (prd-h016), HemoHub (prd-h017), Modulab Gold (prd-h018), BIWER (prd-h019), HemoCell (prd-h020) | Foto de producto — puede ser de sitio oficial del fabricante si tienen autorización |
+| 4.1.2 | Brochure PDF individual | 57 reactivos HemosIL (prd-h021 a prd-h065) | PDFs de ficha técnica por reactivo, si se quieren ofrecer para descarga |
+| 4.1.3 | **Validar contenido** | Los 65 productos | Confirmar que las descripciones son correctas para el mercado argentino |
+
+### 4.2 Inmunología — pendientes
+
+Los datos técnicos (plataformas LIAISON XS/XL y paneles de analitos) están verificados contra PDFs de DiaSorin.
+
+| # | Elemento | Qué necesitamos |
+|---|---|---|
+| 4.2.1 | Imágenes de las plataformas LIAISON XL y XS | Fotos de los analizadores — están disponibles en las imágenes del proveedor ya recibidas (`imgliason/`) |
+| 4.2.2 | Imágenes de los paneles (prd-i003 a prd-i008) | Imágenes representativas por área (p.ej. ícono de infectología, oncología, etc.) — hay imágenes temáticas en `imgliason/` para usar |
+| 4.2.3 | Brochures en español por panel/área | El PDF de menú CLIA está en inglés. ¿Hay versiones en español para descargar? |
+| 4.2.4 | **Validar contenido** | Confirmar que las listas de analitos son las disponibles en Argentina |
+
+### 4.3 Hematología — pendientes (imágenes faltantes son el principal bloqueo)
+
+Los datos técnicos están verificados contra el catálogo HORIBA (PDF firmado por WM Argentina).
+
+| # | Producto | Imagen | Prioridad |
+|---|---|---|---|
+| prd-he001 | Yumizen H2500 / H1500 | ⬜ Placeholder | Alta — instrumento principal |
+| prd-he002 | Yumizen T6000 | ⬜ Placeholder | Alta |
+| prd-he003 | Yumizen P8000 | ⬜ Placeholder | Alta |
+| prd-he004 | Yumizen SPS | ⬜ Placeholder | Media |
+| prd-he005 | CellaVision (DC-1, DM1200, DM9600) | ⬜ Placeholder | Alta |
+| prd-he006 | Cube S | ⬜ Placeholder | Media |
+| prd-he007 | Cube ST | ⬜ Placeholder | Media |
+| prd-he008 | Solución HELO | ⬜ Placeholder | Media |
+| prd-he009 | Yumizen H550 / H500 | ⬜ Placeholder | Alta — instrumento nuevo |
+| prd-he010 | Yumizen H550E / H500E | ⬜ Placeholder | Alta |
+| prd-he011 | Yumizen H500 CRP | ⬜ Placeholder | Alta |
+
+**Acción:** las imágenes de HORIBA están en el PDF en baja resolución. HORIBA debe proveer imágenes de producto en alta resolución (PNG o JPG, fondo blanco o transparente, mínimo 800 px).
+
+### 4.4 Líneas sin datos — bloquean publicación
+
+Las 6 líneas sin productos necesitan contenido antes de publicar. Si alguna no está lista para el lanzamiento, confirmar cuáles salen en la primera versión.
+
+| Línea | Acción requerida |
+|---|---|
+| Anatomía Patológica | Enviar instrumentos y productos con la misma estructura que las líneas ya cargadas |
+| Química Seca | Ídem |
+| Banco de Sangre | Ídem |
+| Diagnóstico Veterinario | Ídem |
+| Cadena de Frío | Ídem |
+| Sistemas Informáticos | Ídem |
 
 ---
 
-## 5. Servicios (`/servicios`)
+## 5. Fabricantes representados
 
-Los 6 servicios están identificados. Falta el texto de cada uno.
+12 fabricantes según el documento. Estado actual:
 
-| # | Servicio | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 5.1 | Asesoramiento | Solo título | Texto de 2–4 párrafos describiendo qué incluye este servicio | ⬜ |
-| 5.2 | Aplicaciones | Solo título | Ídem | ⬜ |
-| 5.3 | Instalación y puesta en marcha | Solo título | Ídem | ⬜ |
-| 5.4 | Capacitación | Solo título | Ídem | ⬜ |
-| 5.5 | Servicio técnico | Solo título | Ídem + cobertura geográfica, tiempos de respuesta | ⬜ |
-| 5.6 | Integración y conectividad | Solo título | Ídem | ⬜ |
+| # | Fabricante | Estado | Logo (color + B/N) | País | Sitio web | Líneas | Autorización uso logo | Est. |
+|---|---|---|---|---|---|---|---|---|
+| 1 | HORIBA | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ Japón | ⬜ | Hematología | ⬜ | 🟨 |
+| 2 | Instrumentation Laboratory | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ EE.UU. | ⬜ | Hemostasia | ⬜ | 🟨 |
+| 3 | DiaSorin | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ Italia | ⬜ | Inmunología | ⬜ | 🟨 |
+| 4 | iLine Microsystems | ✅ Confirmado (datos PDF) | ⬜ Logo en alta | ✅ España | ⬜ | Hemostasia | ⬜ | 🟨 |
+| 5 | Abbott | ✅ Confirmado | ⬜ Logo en alta | ✅ EE.UU. | ⬜ | Biología Molecular | ⬜ | 🟨 |
+| 6 | Alifax | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 7 | Biokit | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 8 | Medical System | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 9 | Ortho | ⚠️ PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 10 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 11 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 12 | *(a identificar)* | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+**Para los 5 fabricantes confirmados (1–5):** los datos del catálogo ya están cargados, pero falta el logo en alta resolución y la confirmación de autorización para usar el logo en el sitio.
 
 ---
 
-## 6. Novedades y Conocimiento (`/novedades`)
+## 6. Servicios (`/servicios`)
 
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 6.1 | Tipos de novedades | Casos de éxito · Eventos · Contenido científico · Empresas representadas — *lista incompleta en el documento* | Lista completa y definitiva de categorías/tipos de publicaciones | ⬜ |
-| 6.2 | Contenido inicial para el lanzamiento | Publicaciones ficticias de ejemplo | Al menos 3–5 publicaciones reales (imagen + fecha + título + resumen + texto completo) | ⬜ |
+Los 6 servicios tienen títulos. Falta el texto de cada uno.
+
+| # | Servicio | Estado | Qué necesitamos |
+|---|---|---|---|
+| 6.1 | Asesoramiento | Solo título | Texto de 2–4 párrafos: qué incluye, cómo funciona |
+| 6.2 | Aplicaciones | Solo título | Ídem |
+| 6.3 | Instalación y puesta en marcha | Solo título | Ídem |
+| 6.4 | Capacitación | Solo título | Ídem |
+| 6.5 | Servicio técnico | Solo título | Ídem + cobertura geográfica, tiempos de respuesta |
+| 6.6 | Integración y conectividad | Solo título | Ídem |
 
 ---
 
 ## 7. Contacto (`/contacto`)
 
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 7.1 | Opciones de "Tipo de consulta" (dropdown) | Sin opciones definidas | Lista de opciones (ej.: Comercial, Servicio técnico, Pedidos, Recursos humanos, Otro) | ⬜ |
-| 7.2 | Mail destinatario por tipo de consulta | — | A qué dirección llega cada tipo | ⬜ |
-| 7.3 | Campos obligatorios | Nombre, empresa, mail, mensaje — provisional | Confirmar qué campos son obligatorios y si falta algún campo | ⬜ |
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 7.1 | Opciones "Tipo de consulta" | Sin definir | Lista de tipos (Comercial, Servicio técnico, Pedidos, RRHH, Otro…) |
+| 7.2 | Mail destinatario por tipo | — | A qué dirección llega cada tipo de consulta |
+| 7.3 | Campos obligatorios | Nombre, empresa, mail, mensaje — provisional | Confirmar o ajustar |
 
 ---
 
 ## 8. Su Socio en Argentina (`/su-socio-en-argentina`)
 
-### 8.1 Contenido de la página
+### 8.1 Contenido
 
-| # | Elemento | Provisorio (origen) | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 8.1 | Texto "Cómo acompañamos el desarrollo" | Texto del documento de contenido | Confirmar si es el texto final o enviar versión revisada | ⬜ |
-| 8.2 | **Etapas del proceso** (Ingreso al mercado · Desarrollo comercial · Lanzamiento · Implementación · Soporte · Crecimiento) | Nombres del documento, sin descripción de etapa | Descripción de cada etapa (2–4 líneas cada una) | ⬜ |
-| 8.3 | Servicios regulatorios | Mencionados sin detalle en el documento | Descripción exacta de los servicios regulatorios que ofrece WM | ⬜ |
-| 8.4 | "Otros mercados relacionados con nuestras nuevas áreas" | Frase genérica del documento | Qué mercados son | ⬜ |
-| 8.5 | 6 tarjetas "¿Por qué WM Argentina?" | Texto del documento | Confirmar si el texto es definitivo | ⬜ |
-| 8.6 | Versión en inglés | Traducción borrador sin revisión profesional | Confirmar quién traduce/valida el inglés y cuándo | ⬜ |
-
-### 8.2 Formulario de contacto (Su Socio)
-
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 8.7 | Campos obligatorios | Empresa, país, nombre, email, descripción del proyecto | Confirmar o modificar | ⬜ |
-| 8.8 | Mail destinatario | — | A qué dirección llegan estas consultas | ⬜ |
-| 8.9 | Idioma de respuesta | — | ¿Se responde en inglés por defecto o según el idioma del contacto? | ⬜ |
-
-### 8.3 Empresas representadas (12 en total)
-
-Las 7 empresas identificadas en el sitio actual se cargan como **PROVISORIAS** — necesitan confirmación y pueden haber cambiado. El documento nuevo menciona 12 en total: necesitamos las 5 restantes.
-
-| # | Empresa | Estado | Logo (color + B/N) | País | Sitio web | Línea(s) | Autorizan uso logo | Est. |
-|---|---|---|---|---|---|---|---|---|
-| 1 | Alifax | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 2 | Horiba | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 3 | Instrumentation Laboratory | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 4 | Liaison | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 5 | Biokit | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 6 | Medical System | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 7 | Ortho | PROVISORIA — sitio anterior | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 8 | *(a completar)* | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 9 | *(a completar)* | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 10 | *(a completar)* | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 11 | *(a completar)* | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 12 | *(a completar)* | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-
----
-
-## 9. Trabajá con Nosotros (`/trabaja-con-nosotros`)
-
-| # | Elemento | Provisorio (origen) | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 9.1 | Texto de cultura de la empresa | Texto del documento de contenido | Confirmar o enviar versión final | ⬜ |
-| 9.2 | Áreas profesionales | Listado del documento | Confirmar o actualizar | ⬜ |
-| 9.3 | Búsquedas abiertas vigentes | Sin datos | Lista de puestos activos (o confirmar que no hay al momento del lanzamiento) | ⬜ |
-| 9.4 | Texto sección "Desarrollo" | Del documento | Confirmar o actualizar | ⬜ |
-| 9.5 | Campos del formulario | Sin definir | Lista de campos y cuáles son obligatorios | ⬜ |
-| 9.6 | CV adjunto | — | ¿Se puede adjuntar CV? ¿Qué formatos se aceptan? | ⬜ |
-| 9.7 | Destino de las postulaciones | — | A qué mail llegan | ⬜ |
-| 9.8 | "Base de Talentos" — retención de datos | — | Por cuánto tiempo se guardan los datos de personas que no quedan seleccionadas | ⬜ |
-
----
-
-## 10. Legales (`/privacidad`, `/terminos`)
-
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 10.1 | Política de privacidad | Página en blanco (título) | Texto legal completo, o confirmar quién lo redacta y cuándo | ⬜ |
-| 10.2 | Términos y condiciones | Página en blanco (título) | Texto legal completo, o confirmar quién lo redacta y cuándo | ⬜ |
-| 10.3 | Política de cookies | Página en blanco (título) | Texto legal completo, o confirmar quién lo redacta y cuándo | ⬜ |
-| 10.4 | Responsable del tratamiento de datos personales | — | Nombre / razón social del responsable (requerido por normativa argentina de datos personales) | ⬜ |
-
----
-
-## 11. Marca y archivos
-
-| # | Elemento | Provisorio | Qué entregarnos | Est. |
-|---|---|---|---|---|
-| 11.1 | Logo (SVG/AI/EPS) | Componente `Logo` con placeholder | Isologotipo horizontal y vertical en 4 versiones (color · negativo · B/N · B/N negativo); isotipo; ícono/favicon | ⬜ |
-| 11.2 | Colores institucionales | `#004f92` y `#009298` (extraídos del vector del manual) | Confirmar que son los correctos — el manual escrito declara otros valores (`#2a4f8e` / `#4d8f95`) | ⬜ |
-| 11.3 | Tipografía web | Ubuntu — provisional | Confirmar Ubuntu o indicar la tipografía de preferencia | ⬜ |
-| 11.4 | Fotos institucionales | Imágenes placeholder | Fotos de sede, equipo, instalaciones, servicio técnico — alta resolución | ⬜ |
-
----
-
-## 12. Técnico / Salida a producción
-
-| # | Elemento | Estado | Qué necesitamos | Est. |
-|---|---|---|---|---|
-| 12.1 | Dominio `wmargentina.com.ar` | Sin acceso | Quién administra el DNS y acceso al registrador | ⬜ |
-| 12.2 | Mails activos del dominio | Sin datos | Lista de cuentas @wmargentina.com.ar activas que no deben interrumpirse al migrar el DNS | ⬜ |
-| 12.3 | Hosting actual | WordPress, a dar de baja | Fecha de vencimiento del plan actual para coordinar la migración | ⬜ |
-| 12.4 | Analítica web | Sin definir | ¿Se usa Google Analytics u otra herramienta? ¿Se muestra aviso de cookies? | ⬜ |
-| 12.5 | Personas responsables del cliente | Sin datos | Quién aprueba el diseño · quién valida contenido técnico/sanitario · quién recibe las consultas del sitio | ⬜ |
-
----
-
-## Resumen de estado
-
-| Sección | Tenemos (provisorio) | Falta | Bloquea publicación |
+| # | Elemento | Estado | Qué necesitamos |
 |---|---|---|---|
-| 0 · Datos globales | Dirección, tel, mails del sitio anterior | Sedes completas, mails confirmados, redes | Sí |
-| 1 · Home | Estructura | Banners reales, claim confirmado | Sí |
-| 2 · Nosotros | Misión/Visión/Valores del sitio anterior | Texto actualizado, fotos, certificaciones | Sí |
-| 3 · Soluciones | Lista tentativa de 10 | Nombres definitivos, descripciones, imágenes | Sí |
-| 4 · Catálogo | Estructura + datos ficticios | Todo el contenido real | Sí |
-| 5 · Servicios | 6 títulos | Texto de cada servicio | Sí |
-| 6 · Novedades | Estructura | Tipos y contenido inicial | Sí |
-| 7 · Contacto | Estructura del formulario | Tipos de consulta, destinatarios | Sí |
-| 8 · Su Socio | Texto borrador, 7 empresas provisorias | Copy final, inglés validado, 12 empresas con logos | Sí |
-| 9 · Trabajá | Texto borrador | Campos, destino, búsquedas vigentes | Sí |
-| 10 · Legales | Páginas en blanco | Texto legal completo | Sí |
-| 11 · Marca | Tokens de color y tipografía | Logo vectorial, fotos institucionales | Sí |
-| 12 · Técnico | — | DNS, plan de migración, responsables | Sí |
+| 8.1 | Texto "Cómo acompañamos el desarrollo" | Borrador del documento | Confirmar si es el texto final |
+| 8.2 | Descripción de las 6 etapas | Solo nombres, sin descripción | 2–4 líneas por etapa |
+| 8.3 | Servicios regulatorios | Mencionados sin detalle | Descripción exacta de los servicios regulatorios |
+| 8.4 | "Otros mercados relacionados con nuestras nuevas áreas" | Frase genérica | Qué mercados son específicamente |
+| 8.5 | 6 tarjetas "¿Por qué WM Argentina?" | Texto del documento | Confirmar si el texto es definitivo |
+
+### 8.2 Formulario
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 8.6 | Campos obligatorios | Empresa, país, nombre, email, descripción | Confirmar o ajustar |
+| 8.7 | Mail destinatario | — | A qué dirección llegan estas consultas |
+| 8.8 | Idioma de respuesta | — | ¿Se responde en inglés o según idioma del contacto? |
+
+### 8.3 Versión en inglés
+
+| # | Elemento | Estado |
+|---|---|---|
+| 8.9 | Traducción al inglés | Borrador sin revisar |
+| 8.10 | Quién valida / aprueba el inglés | ⬜ Sin definir |
+
+---
+
+## 9. Novedades y Conocimiento (`/novedades`)
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 9.1 | Tipos de publicaciones | Incompleto en el documento | Lista definitiva de categorías (casos de éxito, eventos, contenido científico…) |
+| 9.2 | Contenido inicial | Ficticios de ejemplo | Al menos 3–5 publicaciones reales (imagen + fecha + título + resumen + texto completo) |
+
+---
+
+## 10. Trabajá con Nosotros (`/trabaja-con-nosotros`)
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 10.1 | Texto de cultura | Borrador del documento | Confirmar o enviar versión final |
+| 10.2 | Áreas profesionales | Listado del documento | Confirmar o actualizar |
+| 10.3 | Búsquedas abiertas vigentes | Sin datos | Lista de puestos activos (o confirmar que no hay al lanzamiento) |
+| 10.4 | Campos del formulario | Sin definir | Lista de campos y cuáles son obligatorios |
+| 10.5 | CV adjunto | Sin definir | ¿Se puede adjuntar CV? ¿Qué formatos acepta? |
+| 10.6 | Destino de las postulaciones | — | A qué mail llegan |
+| 10.7 | Retención de datos | — | Por cuánto tiempo se guardan los datos de personas no seleccionadas |
+
+---
+
+## 11. Legales (`/privacidad`, `/terminos`, `/cookies`)
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 11.1 | Política de privacidad | Página en blanco | Texto legal completo (Ley 25.326 Argentina) o confirmar quién lo redacta |
+| 11.2 | Términos y condiciones | Página en blanco | Texto legal completo |
+| 11.3 | Política de cookies | Página en blanco | Texto legal completo |
+| 11.4 | Responsable del tratamiento de datos | — | Nombre / razón social del responsable (requerido por normativa) |
+| 11.5 | Analítica web | Sin definir | ¿Se usa Google Analytics u otra? ¿Aviso de cookies? |
+
+---
+
+## 12. Marca y archivos
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 12.1 | **Logo** (SVG/AI/EPS) | Componente con placeholder | Isologotipo horizontal y vertical en 4 versiones (color · negativo · B/N · B/N negativo); isotipo; favicon |
+| 12.2 | Colores institucionales | `#004f92` / `#009298` extraídos del vector del manual | Confirmar: el manual escrito declara `#2a4f8e` / `#4d8f95` — ¿cuál es el correcto? |
+| 12.3 | Tipografía web | Ubuntu — provisional | Confirmar Ubuntu o indicar preferencia |
+| 12.4 | Fotos institucionales | Imágenes placeholder | Fotos de sede, equipo, instalaciones, servicio técnico |
+
+---
+
+## 13. Técnico / Salida a producción
+
+| # | Elemento | Estado | Qué necesitamos |
+|---|---|---|---|
+| 13.1 | Dominio `wmargentina.com.ar` | Sin acceso | Quién administra el DNS y acceso al registrador |
+| 13.2 | Mails activos del dominio | Sin datos | Lista de cuentas @wmargentina.com.ar activas para no interrumpirlas al migrar el DNS |
+| 13.3 | Hosting WordPress actual | Activo | Fecha de vencimiento del plan para coordinar la baja |
+| 13.4 | Personas responsables del cliente | Sin datos | Quién aprueba diseño · quién valida contenido técnico/sanitario · quién recibe las consultas |
+
+---
+
+## Resumen de bloqueantes para publicar
+
+| Área | Estado |
+|---|---|
+| Logo vectorial | ⬜ No entregado |
+| Colores institucionales | ⬜ Sin confirmar |
+| Fotos institucionales | ⬜ No entregadas |
+| Datos de contacto completos | ⬜ Faltan sedes Mendoza/Tandil y redes |
+| Home banners | ⬜ Ninguno real |
+| Nosotros — texto y fotos | ⬜ Texto no confirmado, fotos no entregadas |
+| Servicios — texto de los 6 | ⬜ Solo títulos |
+| Fabricantes 6–12 | ⬜ 4 provisorios sin confirmar, 3 sin identificar |
+| Imágenes hematología (11 productos) | ⬜ Todos con placeholder |
+| Imágenes inmunología (8 productos) | ⬜ Sin imágenes asignadas |
+| Líneas sin productos (6 líneas) | ⬜ Sin datos |
+| Novedades — contenido inicial | ⬜ Sin publicaciones reales |
+| Su Socio — copy final + inglés validado | ⬜ Borrador sin validar |
+| Formularios — tipos y destinatarios | ⬜ Sin definir |
+| Texto legal (privacidad, términos, cookies) | ⬜ Sin texto |
+| Acceso DNS y plan de migración | ⬜ Sin datos |
+| Responsables del cliente identificados | ⬜ Sin datos |
