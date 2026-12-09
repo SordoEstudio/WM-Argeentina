@@ -4,6 +4,17 @@ import Cta from '../../components/layout/Cta.astro';
 import { getCollection } from 'astro:content';
 
 const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.data.order);
+const allProducts = await getCollection('products');
+
+const statsByLine = new Map(
+  lines.map((l) => {
+    const lp = allProducts.filter((p) => p.data.lineId === l.data.id && p.data.status === 'active');
+    return [l.data.id, {
+      instruments: lp.filter((p) => p.data.kind === 'instrument').length,
+      total: lp.length,
+    }];
+  })
+);
 ---
 
 <Base
@@ -20,17 +31,38 @@ const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.dat
   <section class="section">
     <div class="container">
       <ul class="lines-grid" role="list">
-        {lines.map((line) => (
-          <li>
-            <a href={`/soluciones/${line.data.slug}`} class="line-card">
-              <h2 class="line-card__name">{line.data.name}</h2>
-              {line.data.summary !== 'TODO-CLIENTE' && (
-                <p class="line-card__summary">{line.data.summary}</p>
+        {lines.map((line) => {
+          const stats = statsByLine.get(line.data.id)!;
+          return (
+            <li class="line-item">
+              <a href={`/soluciones/${line.data.slug}`} class="line-card">
+                <h2 class="line-card__name">{line.data.name}</h2>
+                {line.data.summary !== 'TODO-CLIENTE' && (
+                  <p class="line-card__summary">{line.data.summary}</p>
+                )}
+                {stats.total > 0 && (
+                  <div class="line-card__stats">
+                    {stats.instruments > 0 && (
+                      <span>{stats.instruments} sistema{stats.instruments !== 1 ? 's' : ''}</span>
+                    )}
+                    {stats.total > 0 && (
+                      <span>{stats.total} producto{stats.total !== 1 ? 's' : ''}</span>
+                    )}
+                  </div>
+                )}
+                <span class="line-card__cta" aria-hidden="true">Ver solución →</span>
+              </a>
+              {stats.total > 0 && (
+                <a
+                  href={`/productos?via=todo&f=line:${line.data.id}`}
+                  class="line-catalog-link"
+                >
+                  Ver en catálogo →
+                </a>
               )}
-              <span class="line-card__cta" aria-hidden="true">Ver solución →</span>
-            </a>
-          </li>
-        ))}
+            </li>
+          );
+        })}
       </ul>
     </div>
   </section>
@@ -76,16 +108,27 @@ const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.dat
     gap: 1.5rem;
   }
 
+  .line-item {
+    display: flex;
+    flex-direction: column;
+  }
+
   .line-card {
     display: flex;
     flex-direction: column;
+    flex: 1;
     padding: 1.75rem;
     background: var(--wm-bg-soft);
     border: 1px solid var(--wm-border);
-    border-radius: var(--radius);
+    border-radius: var(--radius) var(--radius) 0 0;
     text-decoration: none;
     color: var(--wm-text);
     transition: border-color 0.15s, transform 0.15s;
+  }
+
+  /* card without catalog link keeps full border-radius */
+  .line-item:not(:has(.line-catalog-link)) .line-card {
+    border-radius: var(--radius);
   }
 
   .line-card:hover {
@@ -107,11 +150,45 @@ const lines = (await getCollection('lines')).sort((a, b) => a.data.order - b.dat
     flex: 1;
   }
 
+  .line-card__stats {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .line-card__stats span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--wm-teal);
+    background: color-mix(in srgb, var(--wm-teal) 10%, transparent);
+    padding: 0.125rem 0.5rem;
+    border-radius: 4px;
+  }
+
   .line-card__cta {
     display: block;
-    margin-top: 1.25rem;
+    margin-top: 1rem;
     font-size: 0.9375rem;
     font-weight: 500;
     color: var(--wm-teal);
+  }
+
+  .line-catalog-link {
+    display: block;
+    padding: 0.5rem 1.75rem;
+    background: var(--wm-bg);
+    border: 1px solid var(--wm-border);
+    border-top: none;
+    border-radius: 0 0 var(--radius) var(--radius);
+    font-size: 0.8125rem;
+    color: var(--wm-text-muted);
+    text-decoration: none;
+    transition: background 0.12s, color 0.12s;
+  }
+
+  .line-catalog-link:hover {
+    background: var(--wm-blue-tint);
+    color: var(--wm-blue);
   }
 </style>

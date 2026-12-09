@@ -107,6 +107,19 @@ const breadcrumb = [
     </section>
   )}
 
+  {(instruments.length > 0 || openProducts.length > 0) && (
+    <section class="section section--catalog-link">
+      <div class="container">
+        <a
+          href={`/productos?via=todo&f=line:${line.data.id}`}
+          class="btn btn-outline catalog-all-link"
+        >
+          Ver todos los productos de {line.data.name} en el catálogo →
+        </a>
+      </div>
+    </section>
+  )}
+
   <Cta
     title="¿Tenés consultas sobre esta línea de soluciones?"
     body="Nuestro equipo te asesora para encontrar el equipo y la configuración adecuada."
@@ -206,5 +219,14 @@ const breadcrumb = [
   .empty-state {
     color: var(--wm-text-muted);
     font-style: italic;
+  }
+
+  .section--catalog-link {
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--wm-border);
+  }
+
+  .catalog-all-link {
+    font-size: 0.9375rem;
   }
 </style>
