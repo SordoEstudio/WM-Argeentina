@@ -39,7 +39,12 @@ const breadcrumb = [
   description={line.data.seo?.description ?? line.data.summary}
 >
   <!-- Hero de la solución -->
-  <section class="page-hero">
+  <section
+    class="page-hero"
+    style={line.data.image
+      ? `background-image: linear-gradient(rgba(0,79,146,0.80), rgba(0,79,146,0.80)), url('${line.data.image}')`
+      : undefined}
+  >
     <div class="container">
       <Breadcrumb items={breadcrumb} siteUrl={siteUrl} light />
       <h1>{line.data.name}</h1>
@@ -129,7 +134,9 @@ const breadcrumb = [
 
 <style>
   .page-hero {
-    background: var(--wm-blue);
+    background-color: var(--wm-blue);
+    background-size: cover;
+    background-position: center;
     color: #fff;
     padding-block: 4rem;
   }
