@@ -22,8 +22,6 @@ Cada ítem tiene:
 | Item | Estado | Responsable |
 |---|---|---|
 | Logo vectorial (SVG/AI) — 4 versiones (color, negativo, B/N, B/N negativo) + isotipo + favicon | ⬜ | 🟧 WM |
-| Confirmar colores institucionales: `#004f92` / `#009298` (vector del manual) vs `#2a4f8e` / `#4d8f95` (declarados en manual) | ⬜ | 🟧 WM |
-| Confirmar tipografía web (Ubuntu o indicar otra) | ⬜ | 🟧 WM |
 | Fotos institucionales — sede, equipo, instalaciones, servicio técnico (mín. 1200 px) | ⬜ | 🟧 WM |
 
 ### 1.2 Datos de contacto y empresa 🔴
@@ -84,7 +82,7 @@ Decisión requerida: ¿estas 6 líneas salen en el lanzamiento o en una versión
 
 | Item | Página | Estado |
 |---|---|---|
-| Home: 2–3 banners (imagen, título, texto, CTA) | Home | ⬜ |
+| Home: 2–3 banners (imagen, título, texto, CTA) | Home | 🟨 Textos sugeridos implementados (banners 1 y 2); pendiente imágenes reales y confirmación |
 | Nosotros: texto actualizado de presentación, misión, visión, valores | Nosotros | ⬜ |
 | Nosotros: certificaciones y habilitaciones vigentes | Nosotros | ⬜ |
 | Servicios: texto de los 6 servicios (Asesoramiento, Aplicaciones, Instalación, Capacitación, Servicio técnico, Integración) | Servicios | ⬜ |
@@ -92,17 +90,17 @@ Decisión requerida: ¿estas 6 líneas salen en el lanzamiento o en una versión
 | Su Socio: descripción exacta de los servicios regulatorios | Su Socio | ⬜ |
 | Su Socio EN: validación del inglés (quién revisa y cuándo) | Su Socio EN | ⬜ |
 | Novedades: tipos definitivos de publicaciones + 3–5 novedades reales para el lanzamiento | Novedades | ⬜ |
-| Trabajá con Nosotros: texto, áreas, búsquedas vigentes, campos del formulario, destino de postulaciones | Trabajá con Nosotros | ⬜ |
+| Trabajá con Nosotros: texto, áreas, búsquedas vigentes, campos del formulario, destino de postulaciones | Trabajá con Nosotros | 🟨 Áreas profesionales propuestas implementadas (P-22); pendiente validación del cliente y email de RRHH |
 
 ### 1.8 Formularios 🟡
 
 | Item | Estado |
 |---|---|
-| Opciones de "Tipo de consulta" para formulario de Contacto | ⬜ |
 | Mail destinatario por tipo de consulta | ⬜ |
 | Mail destinatario para formulario de Su Socio | ⬜ |
 | Mail destinatario para postulaciones de Trabajá con Nosotros | ⬜ |
 | ¿Se envía confirmación por mail a quien consulta? Texto de esa confirmación | ⬜ |
+| Opciones de "Tipo de consulta" para formulario de Contacto | 🟨 (D-17 ✅ — 6 opciones propuestas implementadas, pendiente confirmación del cliente) |
 
 ### 1.9 Legales 🔴
 
@@ -111,7 +109,7 @@ Decisión requerida: ¿estas 6 líneas salen en el lanzamiento o en una versión
 | Política de privacidad (texto legal — Ley 25.326 Argentina) | ⬜ |
 | Términos y condiciones | ⬜ |
 | Política de cookies | ⬜ |
-| Nombre/razón social del responsable del tratamiento de datos personales | ⬜ |
+| Nombre/razón social del responsable del tratamiento de datos personales | 🟨 WM ARGENTINA S.A. / CUIT 30-68617257-7 cargados en site.json y footer; pendiente incorporar en textos legales |
 
 ### 1.10 Técnico a gestionar por WM Argentina 🔴
 
@@ -153,12 +151,9 @@ Decisión requerida: ¿estas 6 líneas salen en el lanzamiento o en una versión
 
 | Item | Estado |
 |---|---|
-| Mapear categorías del sitio anterior a líneas nuevas (D-18) | ⬜ |
-| Configurar redirects 301 en `vercel.json` para las URLs del sitio WordPress | ⬜ |
-| Verificar `sitemap.xml` y `robots.txt` generados correctamente | ⬜ |
-| `noindex` en entorno preview · `index` solo en producción | ⬜ |
-| `hreflang` ES/EN para sección Su Socio | ⬜ |
-| Datos estructurados: Organization, Product, BreadcrumbList por template | ⬜ |
+| Mapear categorías del sitio anterior a líneas nuevas (D-18) | 🟨 10 líneas mapeadas en `vercel.json`; falta auditar WP para confirmar slugs exactos |
+| Configurar redirects 301 en `vercel.json` para las URLs del sitio WordPress | 🟨 40+ reglas de alta confianza implementadas; falta export de URLs del WP para completar productos y posts (ver `docs/16`) |
+| Datos estructurados Product y BreadcrumbList por template | ⬜ |
 
 ### 2.4 Seguridad 🔴
 
@@ -208,11 +203,11 @@ Decisión requerida: ¿estas 6 líneas salen en el lanzamiento o en una versión
 
 ### Bloqueantes absolutos (🔴 — no se puede publicar sin esto)
 
-1. **Logo** — no entregado
+1. **Logo** — logo vectorial (SVG/AI) no entregado; PNGs ya en uso
 2. **Imágenes de Hematología** — 11 productos con placeholder
 3. **Fabricantes provisorios** — 4 sin confirmar, 3 sin identificar
-4. **Legales** — sin texto de privacidad, términos ni cookies
-5. **Formularios** — sin destinos configurados ni integración con CMS
+4. **Legales** — sin texto de privacidad, términos ni cookies (razón social cargada 🟨)
+5. **Formularios** — tipos de consulta propuestos (D-17 ✅), pero destinos de mail y integración con CMS sin definir
 6. **DNS y migración** — sin acceso al registrador
 7. **Líneas sin contenido** — decisión de qué sale en v1 y qué en v2
 8. **Validación del catálogo** — cliente debe confirmar que las 86 fichas son publicables en Argentina

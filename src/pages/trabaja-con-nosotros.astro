@@ -59,14 +59,44 @@ const culturaRasgos: { icon: string; nombre: string }[] = [
   <!-- Áreas profesionales -->
   <section class="section section--soft" aria-labelledby="areas-heading">
     <div class="container">
-      <h2 id="areas-heading">
-        Áreas profesionales
-        <ContentTag status="falta" label="Falta — P-22" note="Descripción de las áreas profesionales de WM Argentina (P-22)" />
-      </h2>
-      <p class="review-placeholder">
-        TODO-CLIENTE (P-22) — Descripción de las áreas donde se trabaja en WM Argentina
-        (comercial, servicio técnico, administración, logística, etc.).
+      <h2 id="areas-heading">Áreas profesionales</h2>
+      <p class="areas-lead">
+        En WM Argentina trabajamos en equipos interdisciplinarios para acompañar a los laboratorios
+        en cada etapa: desde la venta y la implementación hasta el soporte técnico y la gestión regulatoria.
+        <ContentTag status="validar" label="Validar P-22" note="Confirmar o ajustar áreas y descripciones (P-22)" />
       </p>
+      <ul class="areas-grid" role="list">
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:briefcase" size={24} /></div>
+          <h3 class="area-card__name">Comercial</h3>
+          <p class="area-card__body">Representantes de ventas, gestión de cuentas clave y desarrollo de mercado en todo el país.</p>
+        </li>
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:flask-conical" size={24} /></div>
+          <h3 class="area-card__name">Aplicaciones clínicas</h3>
+          <p class="area-card__body">Bioquímicos y especialistas técnicos que capacitan, validan métodos y acompañan al usuario.</p>
+        </li>
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:wrench" size={24} /></div>
+          <h3 class="area-card__name">Servicio técnico</h3>
+          <p class="area-card__body">Técnicos en equipos biomédicos: instalación, mantenimiento preventivo y correctivo, y posventa.</p>
+        </li>
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:calculator" size={24} /></div>
+          <h3 class="area-card__name">Administración y finanzas</h3>
+          <p class="area-card__body">Facturación, compras, importaciones y gestión financiera.</p>
+        </li>
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:package" size={24} /></div>
+          <h3 class="area-card__name">Logística</h3>
+          <p class="area-card__body">Gestión de stock, almacenamiento en frío y distribución con trazabilidad en todo el territorio.</p>
+        </li>
+        <li class="area-card">
+          <div class="area-card__icon" aria-hidden="true"><Icon name="lucide:shield-check" size={24} /></div>
+          <h3 class="area-card__name">Asuntos regulatorios y calidad</h3>
+          <p class="area-card__body">Gestión de habilitaciones ante ANMAT, seguimiento post-comercialización y sistema de calidad.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -183,6 +213,52 @@ const culturaRasgos: { icon: string; nombre: string }[] = [
   .rasgo-icon {
     color: var(--wm-teal);
     flex-shrink: 0;
+  }
+
+  /* ─── Áreas profesionales ───────────────────────────────── */
+  .areas-lead {
+    color: var(--wm-text);
+    line-height: 1.7;
+    max-width: 70ch;
+    margin: 0 0 2rem;
+  }
+
+  .areas-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .area-card {
+    background: var(--wm-bg);
+    border: 1px solid var(--wm-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .area-card__icon {
+    color: var(--wm-teal);
+    margin-bottom: 0.25rem;
+  }
+
+  .area-card__name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--wm-blue);
+    margin: 0;
+  }
+
+  .area-card__body {
+    font-size: 0.9375rem;
+    color: var(--wm-text-muted);
+    line-height: 1.6;
+    margin: 0;
   }
 
   /* ─── CV contact ─────────────────────────────────────────── */

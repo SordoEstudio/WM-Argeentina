@@ -1,4 +1,6 @@
 {
+  "razonSocial": "WM ARGENTINA S.A.",
+  "cuit": "30-68617257-7",
   "contact": {
     "phone": ["(54 11) 4982.8500", "(54 11) 4982.1455"],
     "email": "TODO-CLIENTE",
@@ -11,7 +13,7 @@
     "hours": "Lun–Vie 8 a 17 hs"
   },
   "offices": [
-    { "name": "Casa Central", "address": "Ángel Peluffo 3944, CABA (C1202ABB)" },
+    { "name": "Casa Central", "address": "Ángel Peluffo 3944, CABA (C1202ABB)", "mapsUrl": "https://maps.app.goo.gl/GkbzXR6833xZiemv8" },
     { "name": "Mendoza", "address": "TODO-CLIENTE" },
     { "name": "Tandil", "address": "TODO-CLIENTE" }
   ],

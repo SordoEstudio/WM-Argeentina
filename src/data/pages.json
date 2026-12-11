@@ -6,20 +6,20 @@
       "homeBanners": [
         {
           "image": "https://images.unsplash.com/photo-1646956141021-d687dcfe5fb9?w=1400&h=600&fit=crop&auto=format&q=80",
-          "title": "TODO-CLIENTE — Título banner 1",
-          "text": "TODO-CLIENTE — Texto del banner 1.",
+          "title": "Hemostasia e inmunología avanzada",
+          "text": "Soluciones completas para laboratorios de alta complejidad: instrumentos, reactivos y soporte técnico especializado.",
           "cta": [
-            { "label": "Conocer soluciones", "href": "/soluciones" }
+            { "label": "Ver soluciones de laboratorio", "href": "/soluciones" }
           ],
           "order": 1,
           "active": true
         },
         {
           "image": "https://images.unsplash.com/photo-1578496479530-799fd6d0803a?w=1400&h=600&fit=crop&auto=format&q=80",
-          "title": "TODO-CLIENTE — Título banner 2",
-          "text": "TODO-CLIENTE — Texto del banner 2.",
+          "title": "Instalación, capacitación y soporte en todo el país",
+          "text": "Nuestro equipo técnico acompaña la implementación de cada tecnología, desde la puesta en marcha hasta la operación diaria.",
           "cta": [
-            { "label": "Contactar un especialista", "href": "/contacto" }
+            { "label": "Conocer nuestros servicios", "href": "/servicios" }
           ],
           "order": 2,
           "active": true

@@ -57,7 +57,10 @@ const { site } = Astro.props;
             <strong>{o.name}</strong>
             {o.address === 'TODO-CLIENTE'
               ? <><br /><ContentTag status="falta" label="Dirección — Falta" note={`Dirección de sede ${o.name} (P-06)`} /></>
-              : <><br />{o.address}</>
+              : <><br />{(o as { mapsUrl?: string }).mapsUrl
+                  ? <a href={(o as { mapsUrl?: string }).mapsUrl} target="_blank" rel="noopener noreferrer">{o.address}</a>
+                  : o.address
+                }</>
             }
           </span>
         </p>
@@ -80,7 +83,7 @@ const { site } = Astro.props;
 
   <div class="footer-bottom">
     <div class="container footer-bottom-inner">
-      <p>&copy; {new Date().getFullYear()} WM Argentina. Todos los derechos reservados.</p>
+      <p>&copy; {new Date().getFullYear()} {site.razonSocial ?? 'WM Argentina'}. CUIT {site.cuit}. Todos los derechos reservados.</p>
       <p class="footer-credit">Desarrollado por <a href="https://harvi.digital" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Harvi Digital</a></p>
     </div>
   </div>

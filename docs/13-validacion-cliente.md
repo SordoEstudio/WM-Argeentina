@@ -41,8 +41,6 @@ Todos los ítems marcados ⬜ que son visibles en el sitio **bloquean la salida 
 | 1.1 | **Banner 1** — imagen + título + texto + CTA | Placeholder de ejemplo | Imagen alta resolución, título (máx. 8 palabras), texto (2–3 líneas), 1–2 botones con texto y destino | ⬜ |
 | 1.2 | **Banner 2** | Placeholder | Ídem | ⬜ |
 | 1.3 | **Banner 3** (opcional) | — | Ídem, o confirmar si van solo 2 | ⬜ |
-| 1.4 | Claim de trayectoria | "+30 años" ✅ — *documento nuevo* | — | ✅ |
-| 1.5 | Claim del sitio anterior | "Mejorando la vida a cada instante" — *sin confirmar* | Confirmar si el claim sigue o se reemplaza | ⬜ |
 
 ---
 
@@ -90,7 +88,6 @@ El sitio tiene 10 líneas definidas. Necesitamos confirmar los nombres definitiv
 | **Hemostasia** | 65 | ✅ Reales (IL + iLine — verificados contra PDFs) | ✅ IL: imágenes oficiales; iLine: pendiente (ver §4.1) | ✅ 2 PDFs | Ver §4.1 |
 | **Inmunología** | 8 | ✅ Reales (DiaSorin — verificados contra PDFs) | ⚠️ Falta imagen por producto (ver §4.2) | ⬜ Brochures en español | Ver §4.2 |
 | **Hematología** | 11 | ✅ Reales (HORIBA — verificados contra PDF) | ⚠️ **Todos con placeholder** (ver §4.3) | ✅ 1 PDF catálogo | Ver §4.3 |
-| **Biología Molecular** | 2 | ✅ Reales (Abbott m2000, Alinity m) | ✅ Tiene imágenes | ✅ 2 PDFs | — |
 | **Anatomía Patológica** | 0 | ⬜ Sin datos | — | — | Todo |
 | **Química Seca** | 0 | ⬜ Sin datos | — | — | Todo |
 | **Banco de Sangre** | 0 | ⬜ Sin datos | — | — | Todo |
@@ -193,9 +190,9 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 
 | # | Elemento | Estado | Qué necesitamos |
 |---|---|---|---|
-| 7.1 | Opciones "Tipo de consulta" | Sin definir | Lista de tipos (Comercial, Servicio técnico, Pedidos, RRHH, Otro…) |
+| 7.1 | Opciones "Tipo de consulta" | 6 opciones propuestas implementadas (D-17 ✅): Información sobre productos/equipos, Solicitud de cotización, Soporte técnico posventa, Capacitación, Consulta comercial/distribución, Otra | Confirmar o ajustar las opciones propuestas |
 | 7.2 | Mail destinatario por tipo | — | A qué dirección llega cada tipo de consulta |
-| 7.3 | Campos obligatorios | Nombre, empresa, mail, mensaje — provisional | Confirmar o ajustar |
+| 7.3 | Campos obligatorios | Solo Nombre, Institución/Empresa y Email son obligatorios; Tipo, Teléfono y Mensaje son opcionales — provisional | Confirmar o ajustar |
 
 ---
 
@@ -233,7 +230,7 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 | # | Elemento | Estado | Qué necesitamos |
 |---|---|---|---|
 | 9.1 | Tipos de publicaciones | Incompleto en el documento | Lista definitiva de categorías (casos de éxito, eventos, contenido científico…) |
-| 9.2 | Contenido inicial | Ficticios de ejemplo | Al menos 3–5 publicaciones reales (imagen + fecha + título + resumen + texto completo) |
+| 9.2 | Contenido inicial | 5 publicaciones de ejemplo con estructura completa e imágenes placeholder (Unsplash) | Al menos 3–5 publicaciones reales (imagen, fecha, título, resumen, texto completo) — las imágenes placeholder deben reemplazarse |
 
 ---
 
@@ -268,8 +265,7 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 | # | Elemento | Estado | Qué necesitamos |
 |---|---|---|---|
 | 12.1 | **Logo** (SVG/AI/EPS) | Componente con placeholder | Isologotipo horizontal y vertical en 4 versiones (color · negativo · B/N · B/N negativo); isotipo; favicon |
-| 12.2 | Colores institucionales | `#004f92` / `#009298` extraídos del vector del manual | Confirmar: el manual escrito declara `#2a4f8e` / `#4d8f95` — ¿cuál es el correcto? |
-| 12.3 | Tipografía web | Ubuntu — provisional | Confirmar Ubuntu o indicar preferencia |
+
 | 12.4 | Fotos institucionales | Imágenes placeholder | Fotos de sede, equipo, instalaciones, servicio técnico |
 
 ---
@@ -290,10 +286,9 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 | Área | Estado |
 |---|---|
 | Logo vectorial | ⬜ No entregado |
-| Colores institucionales | ⬜ Sin confirmar |
 | Fotos institucionales | ⬜ No entregadas |
 | Datos de contacto completos | ⬜ Faltan sedes Mendoza/Tandil y redes |
-| Home banners | ⬜ Ninguno real |
+| Home banners | 🟨 Textos sugeridos implementados (B1 + B2); pendiente imágenes reales y confirmación del cliente |
 | Nosotros — texto y fotos | ⬜ Texto no confirmado, fotos no entregadas |
 | Servicios — texto de los 6 | ⬜ Solo títulos |
 | Fabricantes 6–9 | ⬜ 4 provisorios — logos cargados, falta confirmar vigencia y autorización |
@@ -302,7 +297,8 @@ Los 6 servicios tienen títulos. Falta el texto de cada uno.
 | Líneas sin productos (6 líneas) | ⬜ Sin datos |
 | Novedades — contenido inicial | ⬜ Sin publicaciones reales |
 | Su Socio — copy final + inglés validado | ⬜ Borrador sin validar |
-| Formularios — tipos y destinatarios | ⬜ Sin definir |
+| Formularios — destino de mails | ⬜ Sin definir |
 | Texto legal (privacidad, términos, cookies) | ⬜ Sin texto |
 | Acceso DNS y plan de migración | ⬜ Sin datos |
 | Responsables del cliente identificados | ⬜ Sin datos |
+| Formularios — tipos de consulta | 🟨 Propuesta implementada (D-17 ✅), pendiente confirmar por cliente |

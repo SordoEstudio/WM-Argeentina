@@ -75,9 +75,11 @@ const fullTitle = title ? `${title} | WM Argentina` : 'WM Argentina';
     {description && <meta name="twitter:description" content={description} />}
     {ogImage && <meta name="twitter:image" content={ogImage} />}
 
-    <!-- Favicon — TODO-PENDIENTE(P-01): reemplazar con favicon real -->
+    <!-- Favicon -->
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/images/brand/isotipo-color.png" />
+    <meta name="theme-color" content="#2a4f8e" />
 
     {structuredData && (
       Array.isArray(structuredData)
